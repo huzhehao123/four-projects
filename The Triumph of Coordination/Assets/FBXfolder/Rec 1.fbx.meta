@@ -1,0 +1,1419 @@
+fileFormatVersion: 2
+guid: 381f3a9f22661434f92cc3ad96acae19
+ModelImporter:
+  serializedVersion: 24200
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: "\nClip 'Rec|MC_Training011_mcp' has import animation
+      warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Rec:Solving:Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\t'Rec:Solving:Neck1'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'Rec:Solving:RightHandRing'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'Rec:Solving:RightHandRing1'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'Rec:Solving:RightHandPinky'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'Rec:Solving:RightHandIndex'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'Rec:Solving:RightHandThumb1'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'Rec:Solving:LeftHandRing'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'Rec:Solving:LeftHandRing1'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'Rec:Solving:LeftHandPinky'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'Rec:Solving:LeftHandIndex'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'Rec:Solving:LeftHandThumb1'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n"
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Rec|MC_Training011_mcp
+      takeName: Rec|MC_Training011_mcp
+      internalID: 848154005831181921
+      firstFrame: 0
+      lastFrame: 1253
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human:
+    - boneName: Rec:Solving:Hips
+      humanName: Hips
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:LeftUpLeg
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:RightUpLeg
+      humanName: RightUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:LeftLeg
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:RightLeg
+      humanName: RightLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:LeftFoot
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:RightFoot
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:Spine
+      humanName: Spine
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:Spine1
+      humanName: Chest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:Neck
+      humanName: Neck
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:Head
+      humanName: Head
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:LeftShoulder
+      humanName: LeftShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:RightShoulder
+      humanName: RightShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:LeftArm
+      humanName: LeftUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:RightArm
+      humanName: RightUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:LeftForeArm
+      humanName: LeftLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:RightForeArm
+      humanName: RightLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:LeftHand
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:RightHand
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:LeftToeBase
+      humanName: LeftToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:RightToeBase
+      humanName: RightToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:LeftHandIndex1
+      humanName: Left Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:LeftHandIndex2
+      humanName: Left Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:LeftHandIndex3
+      humanName: Left Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:LeftHandThumb2
+      humanName: Left Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:LeftHandThumb3
+      humanName: Left Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:LeftHandThumb4
+      humanName: Left Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:LeftHandMiddle1
+      humanName: Left Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:LeftHandMiddle2
+      humanName: Left Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:LeftHandMiddle3
+      humanName: Left Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:LeftHandPinky1
+      humanName: Left Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:LeftHandPinky2
+      humanName: Left Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:LeftHandPinky3
+      humanName: Left Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:LeftHandRing2
+      humanName: Left Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:LeftHandRing3
+      humanName: Left Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:LeftHandRing4
+      humanName: Left Little Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:RightHandIndex1
+      humanName: Right Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:RightHandIndex2
+      humanName: Right Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:RightHandIndex3
+      humanName: Right Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:RightHandThumb2
+      humanName: Right Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:RightHandThumb3
+      humanName: Right Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:RightHandThumb4
+      humanName: Right Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:RightHandMiddle1
+      humanName: Right Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:RightHandMiddle2
+      humanName: Right Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:RightHandMiddle3
+      humanName: Right Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:RightHandPinky1
+      humanName: Right Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:RightHandPinky2
+      humanName: Right Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:RightHandPinky3
+      humanName: Right Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:RightHandRing2
+      humanName: Right Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:RightHandRing3
+      humanName: Right Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:RightHandRing4
+      humanName: Right Little Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Rec:Solving:Spine2
+      humanName: UpperChest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    skeleton:
+    - name: Rec 1(Clone)
+      parentName: 
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.000000037748947, y: 0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:Hips
+      parentName: Rec 1(Clone)
+      position: {x: -1.3286461, y: 0.84928364, z: 4.0276084}
+      rotation: {x: -0.7212514, y: 0.026056137, z: 0.010264978, w: 0.69210696}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:Spine
+      parentName: Rec:Labeling:Hips
+      position: {x: -0.00000005483627, y: -0.00000036239624, z: 0.18142492}
+      rotation: {x: 0.0408207, y: -0.019442122, z: -0.058710195, w: 0.9972506}
+      scale: {x: 0.9999998, y: 0.9999999, z: 0.99999994}
+    - name: Rec:Labeling:Head
+      parentName: Rec:Labeling:Spine
+      position: {x: -0.0000001502037, y: -0.0000002002716, z: 0.38012812}
+      rotation: {x: 0.025969397, y: -0.0065164436, z: -0.013520256, w: 0.9995501}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Rec:Labeling:Head_End
+      parentName: Rec:Labeling:Head
+      position: {x: 0.00000011920929, y: 0.000000009536743, z: 0.11026977}
+      rotation: {x: -0.0000000020372681, y: 0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: Rec:Labeling:Head_End_end
+      parentName: Rec:Labeling:Head_End
+      position: {x: -0, y: 0.110269785, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:LeftShoulder
+      parentName: Rec:Labeling:Spine
+      position: {x: -0.000000035762785, y: 0.016399745, z: 0.25286663}
+      rotation: {x: 0.16073683, y: 0.67520887, z: 0.07860133, w: 0.7155967}
+      scale: {x: 0.9999999, y: 0.99999976, z: 0.9999999}
+    - name: Rec:Labeling:LeftArm
+      parentName: Rec:Labeling:LeftShoulder
+      position: {x: 0.00000023841858, y: 0.000000076293944, z: 0.1887749}
+      rotation: {x: -0.09570922, y: 0.5829502, z: -0.34523994, w: 0.7292587}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Rec:Labeling:LeftForeArm
+      parentName: Rec:Labeling:LeftArm
+      position: {x: -0.00000022888183, y: 0.00000022888183, z: 0.29620305}
+      rotation: {x: -0.2500805, y: 0.038133465, z: 0.14583921, w: 0.9564186}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Rec:Labeling:LeftHand
+      parentName: Rec:Labeling:LeftForeArm
+      position: {x: 0.000000019073486, y: 0.000000038146972, z: 0.21246192}
+      rotation: {x: 0.08005753, y: -0.14217162, z: 0.011537281, w: 0.9865318}
+      scale: {x: 1, y: 0.99999976, z: 0.9999999}
+    - name: Rec:Labeling:LeftHandMiddle1
+      parentName: Rec:Labeling:LeftHand
+      position: {x: 0.000000052452087, y: -0.00000015258789, z: 0.08451649}
+      rotation: {x: 0.055287436, y: 0.34816462, z: -0.020574648, w: 0.9355755}
+      scale: {x: 0.99999994, y: 1, z: 0.9999999}
+    - name: Rec:Labeling:LeftHandMiddle2
+      parentName: Rec:Labeling:LeftHandMiddle1
+      position: {x: -0.000000028610229, y: -0.00000050544736, z: 0.04461786}
+      rotation: {x: -7.059731e-10, y: -0.14519471, z: 4.706487e-10, w: 0.9894031}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:LeftHandMiddle3
+      parentName: Rec:Labeling:LeftHandMiddle2
+      position: {x: -0.000000114440915, y: -0.0000003814697, z: 0.02905373}
+      rotation: {x: -0.0000000058486034, y: -0.097450994, z: -0.00000000280733, w: 0.99524033}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: Rec:Labeling:LeftHandMiddle4
+      parentName: Rec:Labeling:LeftHandMiddle3
+      position: {x: -0.000000076293944, y: 0.00000017166137, z: 0.017213153}
+      rotation: {x: 9.313226e-10, y: 4.656604e-10, z: -0.00000000372529, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: Rec:Labeling:LeftHandMiddle4_end
+      parentName: Rec:Labeling:LeftHandMiddle4
+      position: {x: -0, y: 0.01721323, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:LeftHandRing
+      parentName: Rec:Labeling:LeftHand
+      position: {x: 0.0023494482, y: -0.0091494275, z: 0.0023493958}
+      rotation: {x: 0.11604241, y: 0.031211056, z: -0.22528477, w: 0.9668541}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: Rec:Labeling:LeftHandRing1
+      parentName: Rec:Labeling:LeftHandRing
+      position: {x: -0.00000015258789, y: -0.000000114440915, z: 0.07457382}
+      rotation: {x: -0.29257336, y: 0.4350955, z: 0.15193179, w: 0.83786005}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:LeftHandRing2
+      parentName: Rec:Labeling:LeftHandRing1
+      position: {x: 0.000000076293944, y: 0.000000057220458, z: 0.041497152}
+      rotation: {x: -0.00000020588466, y: -0.5035062, z: 0.0000001401309, w: 0.8639916}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Rec:Labeling:LeftHandRing3
+      parentName: Rec:Labeling:LeftHandRing2
+      position: {x: -0.000000028610229, y: 0.0000001335144, z: 0.028503036}
+      rotation: {x: 0.0000011194635, y: -0.004952509, z: -0.000000003725337, w: 0.9999877}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:LeftHandRing4
+      parentName: Rec:Labeling:LeftHandRing3
+      position: {x: -0.000000047683713, y: 0.00000063896175, z: 0.01711441}
+      rotation: {x: 0.000000013969839, y: 0.0000000139698395, z: -0.0000000055879363, w: 1}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: Rec:Labeling:LeftHandRing4_end
+      parentName: Rec:Labeling:LeftHandRing4
+      position: {x: -0, y: 0.017114304, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:LeftHandPinky
+      parentName: Rec:Labeling:LeftHandRing
+      position: {x: 0.0023493958, y: -0.00914958, z: 0.0023495483}
+      rotation: {x: 0.025292665, y: 0.115766615, z: 0.27881446, w: 0.95300627}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:LeftHandPinky1
+      parentName: Rec:Labeling:LeftHandPinky
+      position: {x: 0.000000076293944, y: -0.00000019550323, z: 0.06271372}
+      rotation: {x: -0.043389875, y: 0.1979831, z: 0.008772784, w: 0.9792053}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1}
+    - name: Rec:Labeling:LeftHandPinky2
+      parentName: Rec:Labeling:LeftHandPinky1
+      position: {x: -0.000000038146972, y: 0.00000029563904, z: 0.03390391}
+      rotation: {x: 0.000000044828806, y: -0.31084526, z: -0.000000011758375, w: 0.95046055}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:LeftHandPinky3
+      parentName: Rec:Labeling:LeftHandPinky2
+      position: {x: -0.000000009536743, y: -0.00000019073485, z: 0.02153944}
+      rotation: {x: 0.0000011278128, y: -0.040214192, z: -0.000000046603823, w: 0.9991911}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: Rec:Labeling:LeftHandPinky4
+      parentName: Rec:Labeling:LeftHandPinky3
+      position: {x: -0.000000019073486, y: 0.00000023841858, z: 0.015788592}
+      rotation: {x: 0.0000000027939677, y: 0.000000012805686, z: 0.0000000018626451, w: 1}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: Rec:Labeling:LeftHandPinky4_end
+      parentName: Rec:Labeling:LeftHandPinky4
+      position: {x: -0, y: 0.015788691, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:LeftHandIndex
+      parentName: Rec:Labeling:LeftHand
+      position: {x: 0.0023494004, y: 0.009148807, z: 0.002349472}
+      rotation: {x: -0.10046428, y: 0.021391446, z: 0.063913114, w: 0.9926553}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.9999999}
+    - name: Rec:Labeling:LeftHandIndex1
+      parentName: Rec:Labeling:LeftHandIndex
+      position: {x: -0, y: 0.00000014305114, z: 0.08168411}
+      rotation: {x: 0.189901, y: 0.19333963, z: -0.03817256, w: 0.9618213}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:LeftHandIndex2
+      parentName: Rec:Labeling:LeftHandIndex1
+      position: {x: -0.000000019073486, y: 0.0000002670288, z: 0.043305755}
+      rotation: {x: -0.000000823768, y: 0.14531887, z: -0.000000118605655, w: 0.9893849}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:LeftHandIndex3
+      parentName: Rec:Labeling:LeftHandIndex2
+      position: {x: 0.000000038146972, y: 0.00000045776366, z: 0.025860041}
+      rotation: {x: 0.000000066227635, y: -0.2116751, z: -0.000000021440599, w: 0.9773401}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: Rec:Labeling:LeftHandIndex4
+      parentName: Rec:Labeling:LeftHandIndex3
+      position: {x: 0.000000038146972, y: -0.000000076293944, z: 0.015650071}
+      rotation: {x: 0.000000066589564, y: -0.0000000037252907, z: -0.0000000037252907, w: 1}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: Rec:Labeling:LeftHandIndex4_end
+      parentName: Rec:Labeling:LeftHandIndex4
+      position: {x: -0, y: 0.015650185, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:LeftHandThumb1
+      parentName: Rec:Labeling:LeftHandIndex
+      position: {x: 0.007048263, y: 0.009148979, z: 0.002348976}
+      rotation: {x: -0.15924388, y: 0.10816554, z: -0.5335253, w: 0.82358515}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: Rec:Labeling:LeftHandThumb2
+      parentName: Rec:Labeling:LeftHandThumb1
+      position: {x: 0.00000019073485, y: 0.000000085830685, z: 0.053356357}
+      rotation: {x: 0.20139998, y: 0.017308565, z: -0.0035596704, w: 0.97934973}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: Rec:Labeling:LeftHandThumb3
+      parentName: Rec:Labeling:LeftHandThumb2
+      position: {x: -0.000000114440915, y: -0.00000012397766, z: 0.035893857}
+      rotation: {x: -0.000000982647, y: 0.40650275, z: -0.0000001279276, w: 0.91364956}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: Rec:Labeling:LeftHandThumb4
+      parentName: Rec:Labeling:LeftHandThumb3
+      position: {x: 0.00000016212464, y: -0.0000001335144, z: 0.021437325}
+      rotation: {x: 0.000000059604645, y: 0.0000000013969839, z: -0.000000007450581, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:LeftHandThumb4_end
+      parentName: Rec:Labeling:LeftHandThumb4
+      position: {x: -0, y: 0.021437394, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:RightShoulder
+      parentName: Rec:Labeling:Spine
+      position: {x: -0.000000035762785, y: 0.016399745, z: 0.25286663}
+      rotation: {x: -0.14665978, y: -0.64869124, z: 0.3619752, w: 0.6531956}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: Rec:Labeling:Rec_cluster1
+      parentName: Rec:Labeling:RightShoulder
+      position: {x: 0.063509874, y: 0.035516378, z: 0.08469815}
+      rotation: {x: -0.101961404, y: 0.722725, z: 0.14144462, w: 0.66877943}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1}
+    - name: Rec:Labeling:Rec_cluster1_end
+      parentName: Rec:Labeling:Rec_cluster1
+      position: {x: -0, y: 0.094387464, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:RightArm
+      parentName: Rec:Labeling:RightShoulder
+      position: {x: 0.0000002002716, y: -0.000000076293944, z: 0.1887749}
+      rotation: {x: -0.40010247, y: -0.4504618, z: 0.0027301668, w: 0.7981195}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: Rec:Labeling:RightForeArm
+      parentName: Rec:Labeling:RightArm
+      position: {x: -0, y: -0.00000020980835, z: 0.29620305}
+      rotation: {x: -0.20384838, y: -0.053453185, z: -0.24794881, w: 0.94557387}
+      scale: {x: 1.0000001, y: 1, z: 1.0000001}
+    - name: Rec:Labeling:RightHand
+      parentName: Rec:Labeling:RightForeArm
+      position: {x: 0.000000047683713, y: 0.00000016212464, z: 0.21246158}
+      rotation: {x: 0.04616393, y: 0.25120977, z: -0.0119956015, w: 0.96675676}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:RightHandMiddle1
+      parentName: Rec:Labeling:RightHand
+      position: {x: -0, y: -0.00000042438506, z: 0.08491703}
+      rotation: {x: 0.0757424, y: -0.18267995, z: 0.014116854, w: 0.9801489}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1}
+    - name: Rec:Labeling:RightHandMiddle2
+      parentName: Rec:Labeling:RightHandMiddle1
+      position: {x: -0.00000020980835, y: 0.00000012397766, z: 0.044814795}
+      rotation: {x: 9.223429e-10, y: -0.6530652, z: 0.0000000021521338, w: 0.7573017}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.9999999}
+    - name: Rec:Labeling:RightHandMiddle3
+      parentName: Rec:Labeling:RightHandMiddle2
+      position: {x: -0.000000076293944, y: -0.00000015258789, z: 0.02915697}
+      rotation: {x: 0.0000000018700859, y: -0.08911695, z: -0.0000000037401717, w: 0.99602115}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Rec:Labeling:RightHandMiddle4
+      parentName: Rec:Labeling:RightHandMiddle3
+      position: {x: -0.000000038146972, y: -0.00000031232832, z: 0.01731491}
+      rotation: {x: 1.0786876e-26, y: 5.238689e-10, z: 0.0000000016298145, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:RightHandMiddle4_end
+      parentName: Rec:Labeling:RightHandMiddle4
+      position: {x: -0, y: 0.017315019, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:RightHandRing
+      parentName: Rec:Labeling:RightHand
+      position: {x: -0.002349167, y: -0.009046442, z: 0.0023493958}
+      rotation: {x: 0.096833855, y: -0.011434788, z: 0.103023335, w: 0.98988825}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Rec:Labeling:RightHandRing1
+      parentName: Rec:Labeling:RightHandRing
+      position: {x: -0.00000015258789, y: 0.00000023841858, z: 0.07494713}
+      rotation: {x: -0.1537865, y: -0.2948496, z: -0.048143096, w: 0.9418576}
+      scale: {x: 1, y: 0.9999999, z: 0.99999994}
+    - name: Rec:Labeling:RightHandRing2
+      parentName: Rec:Labeling:RightHandRing1
+      position: {x: 0.000000028610229, y: -0.00000020980835, z: 0.041684892}
+      rotation: {x: 0.00000016332451, y: -0.24482872, z: -0.000000050189048, w: 0.96956635}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:RightHandRing3
+      parentName: Rec:Labeling:RightHandRing2
+      position: {x: 0.000000114440915, y: 0.00000020980835, z: 0.028589286}
+      rotation: {x: 0.0000001972734, y: -0.08794165, z: -0.00000001308923, w: 0.99612564}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Rec:Labeling:RightHandRing4
+      parentName: Rec:Labeling:RightHandRing3
+      position: {x: -0.000000030994414, y: -0.0000001335144, z: 0.017215384}
+      rotation: {x: 0.00000007078051, y: 0.00000001117587, z: 0.0000000055879354, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1.0000001}
+    - name: Rec:Labeling:RightHandRing4_end
+      parentName: Rec:Labeling:RightHandRing4
+      position: {x: -0, y: 0.017215509, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:RightHandPinky
+      parentName: Rec:Labeling:RightHandRing
+      position: {x: -0.0023495483, y: -0.00904547, z: 0.0023493397}
+      rotation: {x: 0.050715365, y: -0.07697485, z: -0.14128125, w: 0.98566854}
+      scale: {x: 1, y: 0.9999999, z: 1}
+    - name: Rec:Labeling:RightHandPinky1
+      parentName: Rec:Labeling:RightHandPinky
+      position: {x: -0, y: 0.0000005125999, z: 0.06303932}
+      rotation: {x: 0.004179116, y: -0.22555532, z: 0.00096746767, w: 0.97422093}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: Rec:Labeling:RightHandPinky2
+      parentName: Rec:Labeling:RightHandPinky1
+      position: {x: 0.00000006198883, y: -0.000000013113022, z: 0.034019627}
+      rotation: {x: -0.000000990859, y: 0.03881207, z: -0.00000003705527, w: 0.99924654}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: Rec:Labeling:RightHandPinky3
+      parentName: Rec:Labeling:RightHandPinky2
+      position: {x: 0.000000042915342, y: 0.00000017404555, z: 0.021629138}
+      rotation: {x: 0.0000014134323, y: -0.13508576, z: -0.00000018513845, w: 0.99083394}
+      scale: {x: 0.9999999, y: 0.9999998, z: 0.99999994}
+    - name: Rec:Labeling:RightHandPinky4
+      parentName: Rec:Labeling:RightHandPinky3
+      position: {x: 0.0000002002716, y: 0.00000014841557, z: 0.015882052}
+      rotation: {x: 0.0000000020954762, y: -0.000000003259629, z: 0.000000008934876, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: Rec:Labeling:RightHandPinky4_end
+      parentName: Rec:Labeling:RightHandPinky4
+      position: {x: -0, y: 0.015882056, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:RightHandIndex
+      parentName: Rec:Labeling:RightHand
+      position: {x: -0.0023493194, y: 0.009045143, z: 0.002349472}
+      rotation: {x: -0.11800527, y: -0.047569424, z: -0.055426173, w: 0.9903231}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: Rec:Labeling:RightHandIndex1
+      parentName: Rec:Labeling:RightHandIndex
+      position: {x: -0.000000076293944, y: 0.00000025749205, z: 0.0821257}
+      rotation: {x: 0.26879656, y: -0.09285822, z: 0.02604455, w: 0.9583566}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: Rec:Labeling:RightHandIndex2
+      parentName: Rec:Labeling:RightHandIndex1
+      position: {x: -0, y: 0.0000002002716, z: 0.04347677}
+      rotation: {x: 0.00000028712134, y: -0.85429823, z: -0.00000046836053, w: 0.51978326}
+      scale: {x: 1, y: 0.9999999, z: 0.99999994}
+    - name: Rec:Labeling:RightHandIndex3
+      parentName: Rec:Labeling:RightHandIndex2
+      position: {x: 0.00000008106232, y: -0.00000028610228, z: 0.025975961}
+      rotation: {x: -0.0000010608903, y: -0.077599496, z: 0.00000008267133, w: 0.9969846}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:RightHandIndex4
+      parentName: Rec:Labeling:RightHandIndex3
+      position: {x: -0.000000114440915, y: 0.000000035762785, z: 0.015742721}
+      rotation: {x: -0.000000005005859, y: -1.1641532e-10, z: 0.0000000011641533, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:RightHandIndex4_end
+      parentName: Rec:Labeling:RightHandIndex4
+      position: {x: -0, y: 0.015742736, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:RightHandThumb1
+      parentName: Rec:Labeling:RightHandIndex
+      position: {x: -0.007048454, y: 0.009045905, z: 0.0023493576}
+      rotation: {x: -0.15728678, y: -0.18521318, z: 0.5989198, w: 0.76305443}
+      scale: {x: 0.99999994, y: 1, z: 1.0000001}
+    - name: Rec:Labeling:RightHandThumb2
+      parentName: Rec:Labeling:RightHandThumb1
+      position: {x: -0.00000043869017, y: -0.0000001335144, z: 0.053758495}
+      rotation: {x: 0.0720185, y: -0.062497117, z: 0.0045217695, w: 0.9954331}
+      scale: {x: 0.9999999, y: 0.99999994, z: 0.9999999}
+    - name: Rec:Labeling:RightHandThumb3
+      parentName: Rec:Labeling:RightHandThumb2
+      position: {x: -0.00000019073485, y: 0.00000021934508, z: 0.03602081}
+      rotation: {x: -0.0000006983594, y: -0.42290968, z: 0.00000034429792, w: 0.90617186}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Rec:Labeling:RightHandThumb4
+      parentName: Rec:Labeling:RightHandThumb3
+      position: {x: -0.000000114440915, y: 0.00000025272368, z: 0.021564253}
+      rotation: {x: 0.000000054482378, y: -0.000000003841706, z: -2.829941e-24, w: 1}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.9999999}
+    - name: Rec:Labeling:RightHandThumb4_end
+      parentName: Rec:Labeling:RightHandThumb4
+      position: {x: -0, y: 0.021564178, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:LeftUpLeg
+      parentName: Rec:Labeling:Hips
+      position: {x: 0.10401065, y: -0.00000046014785, z: -0.000000023841856}
+      rotation: {x: 0.028895823, y: -0.0342405, z: -0.10030736, w: 0.9939472}
+      scale: {x: 0.9999999, y: 0.99999994, z: 0.99999994}
+    - name: Rec:Labeling:LeftLeg
+      parentName: Rec:Labeling:LeftUpLeg
+      position: {x: 0.000000069141386, y: -0.00000044345856, z: -0.4053272}
+      rotation: {x: -0.13433155, y: 0.0000000016740916, z: -0.0000000022468072, w: 0.99093646}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: Rec:Labeling:LeftFoot
+      parentName: Rec:Labeling:LeftLeg
+      position: {x: -0.0000001335144, y: 0.00000018715858, z: -0.39762354}
+      rotation: {x: 0.05646792, y: 0.059670124, z: -0.124107584, w: 0.9888621}
+      scale: {x: 1, y: 0.9999999, z: 1.0000001}
+    - name: Rec:Labeling:LeftToeBase
+      parentName: Rec:Labeling:LeftFoot
+      position: {x: -0.00000002577901, y: 0.14769597, z: 0.0000000333786}
+      rotation: {x: 0.25576708, y: -9.633648e-10, z: 0.000000019447945, w: 0.96673846}
+      scale: {x: 1, y: 1.0000001, z: 0.99999994}
+    - name: Rec:Labeling:LeftToeEnd
+      parentName: Rec:Labeling:LeftToeBase
+      position: {x: -0.000000053346156, y: 0.07191511, z: -0.0000000047683715}
+      rotation: {x: 0.0000000037252907, y: 0.0000000023283064, z: -0.000000008149073, w: 1}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.9999999}
+    - name: Rec:Labeling:LeftToeEnd_end
+      parentName: Rec:Labeling:LeftToeEnd
+      position: {x: -0, y: 0.071915075, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:RightUpLeg
+      parentName: Rec:Labeling:Hips
+      position: {x: -0.10401059, y: -0.00000012159347, z: 0.000000007152557}
+      rotation: {x: -0.008522314, y: -0.012789926, z: 0.061675325, w: 0.9979779}
+      scale: {x: 1, y: 0.9999999, z: 1}
+    - name: Rec:Labeling:RightLeg
+      parentName: Rec:Labeling:RightUpLeg
+      position: {x: -0.00000014290214, y: -0.00000008106232, z: -0.40532717}
+      rotation: {x: -0.05652313, y: 5.830087e-11, z: -0.0000000014648092, w: 0.9984013}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Labeling:RightFoot
+      parentName: Rec:Labeling:RightLeg
+      position: {x: 0.000000020638108, y: 0.00000023782253, z: -0.3976235}
+      rotation: {x: 0.022062963, y: 0.009986119, z: 0.13286588, w: 0.9908381}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: Rec:Labeling:RightToeBase
+      parentName: Rec:Labeling:RightFoot
+      position: {x: -0.00000008806586, y: 0.14769591, z: 0.0000000017881393}
+      rotation: {x: 0.27971694, y: -0.000000007275331, z: -0.000000004122686, w: 0.96008253}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: Rec:Labeling:RightToeEnd
+      parentName: Rec:Labeling:RightToeBase
+      position: {x: -0.00000016510486, y: 0.07191513, z: -0.000000038146972}
+      rotation: {x: 0.0000000074505815, y: 0.0000000037252907, z: 9.313228e-10, w: 1}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.99999994}
+    - name: Rec:Labeling:RightToeEnd_end
+      parentName: Rec:Labeling:RightToeEnd
+      position: {x: -0, y: 0.071915075, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:Hips
+      parentName: Rec 1(Clone)
+      position: {x: 0, y: 0.80814344, z: -0.00000041582405}
+      rotation: {x: 0.014656906, y: -0.6654598, z: -0.7462671, w: 0.0058227144}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:Spine
+      parentName: Rec:Solving:Hips
+      position: {x: 0.00000012159347, y: 0.00000029325486, z: 0.10443766}
+      rotation: {x: 0.11226804, y: -0.012255652, z: -0.0031484878, w: 0.9935974}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: Rec:Solving:Spine1
+      parentName: Rec:Solving:Spine
+      position: {x: 0.000000052452087, y: 0.0000005865097, z: 0.1044376}
+      rotation: {x: -0.0183829, y: -0.0125617655, z: -0.0015218713, w: 0.999751}
+      scale: {x: 1, y: 0.99999994, z: 1.0000001}
+    - name: Rec:Solving:Spine2
+      parentName: Rec:Solving:Spine1
+      position: {x: 0.00000007867813, y: 0.000000009536743, z: 0.10443764}
+      rotation: {x: -0.038894534, y: -0.00091542926, z: -0.0020306264, w: 0.9992409}
+      scale: {x: 1, y: 0.9999998, z: 1}
+    - name: Rec:Solving:Spine3
+      parentName: Rec:Solving:Spine2
+      position: {x: -0.000000042915342, y: -0.00000035107135, z: 0.10443759}
+      rotation: {x: 0.004728845, y: -0.00082598237, z: -0.0020686216, w: 0.99998635}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:Neck
+      parentName: Rec:Solving:Spine3
+      position: {x: -0.00000015258789, y: 0.013427276, z: 0.13427682}
+      rotation: {x: -0.086474955, y: 0.061224505, z: -0.010340573, w: 0.99431723}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: Rec:Solving:Neck1
+      parentName: Rec:Solving:Neck
+      position: {x: 0.000000038146972, y: 0.000000028610229, z: 0.054731395}
+      rotation: {x: -0.02616328, y: -0.0026364801, z: -0.007559178, w: 0.9996257}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:Head
+      parentName: Rec:Solving:Neck1
+      position: {x: 0.000000104904174, y: 0.0000002002716, z: 0.054731235}
+      rotation: {x: 0.18635911, y: -0.08899295, z: -0.015459105, w: 0.9783208}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: Rec:Solving:HeadEnd
+      parentName: Rec:Solving:Head
+      position: {x: -0.000000019073486, y: 0.00000019073485, z: 0.085300215}
+      rotation: {x: 1.2655681e-26, y: 9.313226e-10, z: -0.0000000011641533, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:HeadEnd_end
+      parentName: Rec:Solving:HeadEnd
+      position: {x: -0, y: 0.08530013, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:RightShoulder
+      parentName: Rec:Solving:Spine3
+      position: {x: -0.000000030994414, y: -0.0000004225969, z: 0.09399369}
+      rotation: {x: -0.029358445, y: -0.73733264, z: -0.026850948, w: 0.67435724}
+      scale: {x: 1.0000001, y: 0.99999994, z: 1}
+    - name: Rec:Solving:RightArm
+      parentName: Rec:Solving:RightShoulder
+      position: {x: 0.00000009298324, y: -0.00000013768673, z: 0.17023307}
+      rotation: {x: 0.064403005, y: 0.033737235, z: 0.16067483, w: 0.98432595}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Rec:Solving:RightForeArm
+      parentName: Rec:Solving:RightArm
+      position: {x: 0.000000095367426, y: 0.0000005149841, z: 0.29110077}
+      rotation: {x: -0.030781168, y: 0.0077368366, z: -0.10292558, w: 0.9941826}
+      scale: {x: 1, y: 0.9999999, z: 0.9999999}
+    - name: Rec:Solving:RightHand
+      parentName: Rec:Solving:RightForeArm
+      position: {x: -0.00000017166137, y: -0.00000034332274, z: 0.20784114}
+      rotation: {x: 0.046052676, y: 0.07377752, z: -0.005997223, w: 0.9961929}
+      scale: {x: 1, y: 0.99999994, z: 0.9999999}
+    - name: Rec:Solving:RightHandMiddle1
+      parentName: Rec:Solving:RightHand
+      position: {x: -0.000000019073486, y: 0.00000016212464, z: 0.08783451}
+      rotation: {x: 0.018166559, y: -0.07463064, z: 0.009999294, w: 0.9969956}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1}
+    - name: Rec:Solving:RightHandMiddle2
+      parentName: Rec:Solving:RightHandMiddle1
+      position: {x: 0.00000015258789, y: -0.00000020503997, z: 0.04638033}
+      rotation: {x: 0.000005926936, y: -0.030828442, z: 0.0000005559995, w: 0.9995247}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Rec:Solving:RightHandMiddle3
+      parentName: Rec:Solving:RightHandMiddle2
+      position: {x: -0.000000019073486, y: -0.00000026226044, z: 0.030387744}
+      rotation: {x: -0.00000651171, y: -0.03678878, z: 0.0000009993904, w: 0.9993231}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:RightHandMiddle4
+      parentName: Rec:Solving:RightHandMiddle3
+      position: {x: -0.000000076293944, y: -0.0000000333786, z: 0.017828703}
+      rotation: {x: 0.0000000018626451, y: -0.000000003376046, z: 0.0000000027939682, w: 1}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: Rec:Solving:RightHandMiddle4_end
+      parentName: Rec:Solving:RightHandMiddle4
+      position: {x: -0, y: 0.017828595, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:RightHandRing
+      parentName: Rec:Solving:RightHand
+      position: {x: -0.002349434, y: -0.009673433, z: 0.0023493576}
+      rotation: {x: 0.0636691, y: -0.01028711, z: -0.054803297, w: 0.9964121}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: Rec:Solving:RightHandRing1
+      parentName: Rec:Solving:RightHandRing
+      position: {x: -0, y: -0.000000104904174, z: 0.07753338}
+      rotation: {x: 0.00044081698, y: -0.20312081, z: 0.000091399896, w: 0.9791536}
+      scale: {x: 0.99999994, y: 0.9999999, z: 1}
+    - name: Rec:Solving:RightHandRing2
+      parentName: Rec:Solving:RightHandRing1
+      position: {x: 0.00000022888183, y: 0.00000015258789, z: 0.043043688}
+      rotation: {x: -0.06231519, y: 0.14650129, z: -0.018422915, w: 0.9870739}
+      scale: {x: 0.99999994, y: 0.9999999, z: 1}
+    - name: Rec:Solving:RightHandRing3
+      parentName: Rec:Solving:RightHandRing2
+      position: {x: -0.00000005841255, y: -0.000000076293944, z: 0.029721564}
+      rotation: {x: 0.0000080876025, y: -0.03795085, z: -0.00000083819003, w: 0.9992797}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: Rec:Solving:RightHandRing4
+      parentName: Rec:Solving:RightHandRing3
+      position: {x: -0.000000019073486, y: 0.00000058174135, z: 0.017725868}
+      rotation: {x: 0.7040037, y: -0.000002361833, z: 0.0000071700556, w: 0.7101964}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: Rec:Solving:RightHandRing4_end
+      parentName: Rec:Solving:RightHandRing4
+      position: {x: -0, y: 0.017726127, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:RightHandPinky
+      parentName: Rec:Solving:RightHandRing
+      position: {x: -0.0023493576, y: -0.00967371, z: 0.002349472}
+      rotation: {x: 0.06741999, y: -0.026369864, z: -0.08026912, w: 0.99414086}
+      scale: {x: 1, y: 1, z: 0.9999999}
+    - name: Rec:Solving:RightHandPinky1
+      parentName: Rec:Solving:RightHandPinky
+      position: {x: -0.000000038146972, y: 0.00000010967254, z: 0.06488306}
+      rotation: {x: -0.07878519, y: -0.037415445, z: -0.008373062, w: 0.99615407}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: Rec:Solving:RightHandPinky2
+      parentName: Rec:Solving:RightHandPinky1
+      position: {x: 0.00000025749205, y: 0.00000012874602, z: 0.035309054}
+      rotation: {x: -0.0000027194603, y: -0.031190947, z: -0.000000111758645, w: 0.99951345}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:RightHandPinky3
+      parentName: Rec:Solving:RightHandPinky2
+      position: {x: 0.0000001335144, y: -0.00000033855437, z: 0.022557106}
+      rotation: {x: 0.000009147024, y: -0.03455153, z: 0.0000006677984, w: 0.99940294}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: Rec:Solving:RightHandPinky4
+      parentName: Rec:Solving:RightHandPinky3
+      position: {x: -0.00000019073485, y: 0.00000021934508, z: 0.016353492}
+      rotation: {x: -0.00000007357448, y: -0.000000007450581, z: -9.313226e-10, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:RightHandPinky4_end
+      parentName: Rec:Solving:RightHandPinky4
+      position: {x: -0, y: 0.016353121, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:RightHandIndex
+      parentName: Rec:Solving:RightHand
+      position: {x: -0.0023494815, y: 0.009673614, z: 0.0023492812}
+      rotation: {x: -0.09800063, y: -0.011893065, z: -0.057203718, w: 0.9934698}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.99999994}
+    - name: Rec:Solving:RightHandIndex1
+      parentName: Rec:Solving:RightHandIndex
+      position: {x: 0.000000076293944, y: -0.000000047683713, z: 0.08497654}
+      rotation: {x: -0.23701726, y: -0.02234343, z: -0.016306683, w: 0.9711116}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: Rec:Solving:RightHandIndex2
+      parentName: Rec:Solving:RightHandIndex1
+      position: {x: -0.0000001335144, y: 0.00000011920929, z: 0.045153923}
+      rotation: {x: -0.0000024735918, y: -0.02698048, z: 0.000002135522, w: 0.99963605}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.9999999}
+    - name: Rec:Solving:RightHandIndex3
+      parentName: Rec:Solving:RightHandIndex2
+      position: {x: -0.00000019073485, y: -0.00000011920929, z: 0.027014589}
+      rotation: {x: 0.0000034323614, y: -0.039627746, z: 0.000000037372736, w: 0.99921453}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1}
+    - name: Rec:Solving:RightHandIndex4
+      parentName: Rec:Solving:RightHandIndex3
+      position: {x: -0, y: 0.00000009059906, z: 0.016209621}
+      rotation: {x: 0.00000010896475, y: 0.0000000013387762, z: -8.835214e-25, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Rec:Solving:RightHandIndex4_end
+      parentName: Rec:Solving:RightHandIndex4
+      position: {x: -0, y: 0.016209677, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:RightHandThumb1
+      parentName: Rec:Solving:RightHandIndex
+      position: {x: -0.007048111, y: 0.00967351, z: 0.0023493958}
+      rotation: {x: -0.17905489, y: -0.15389463, z: 0.6033141, w: 0.7617532}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: Rec:Solving:RightHandThumb2
+      parentName: Rec:Solving:RightHandThumb1
+      position: {x: 0.00000019073485, y: 0.000000029802322, z: 0.05573141}
+      rotation: {x: 0.19966763, y: -0.064692095, z: 0.002635206, w: 0.9777223}
+      scale: {x: 0.9999999, y: 0.99999994, z: 1}
+    - name: Rec:Solving:RightHandThumb3
+      parentName: Rec:Solving:RightHandThumb2
+      position: {x: -0.00000045776366, y: 0.000000028610229, z: 0.037444744}
+      rotation: {x: -0.0000025480983, y: -0.04007433, z: 0.00000015832482, w: 0.9991967}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: Rec:Solving:RightHandThumb4
+      parentName: Rec:Solving:RightHandThumb3
+      position: {x: 0.0000001335144, y: -0.00000021934508, z: 0.022203788}
+      rotation: {x: 0.70401883, y: -0.0000015366819, z: -0.0000031483398, w: 0.71018136}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: Rec:Solving:RightHandThumb4_end
+      parentName: Rec:Solving:RightHandThumb4
+      position: {x: -0, y: 0.022203762, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:LeftShoulder
+      parentName: Rec:Solving:Spine3
+      position: {x: -0.000000030994414, y: -0.0000004225969, z: 0.09399369}
+      rotation: {x: -0.068608046, y: 0.77134854, z: 0.056054927, w: 0.630216}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: Rec:Solving:LeftArm
+      parentName: Rec:Solving:LeftShoulder
+      position: {x: 0.00000012397766, y: -0.0000007210672, z: 0.17023313}
+      rotation: {x: 0.08797891, y: -0.04874947, z: -0.28075707, w: 0.954494}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: Rec:Solving:LeftForeArm
+      parentName: Rec:Solving:LeftArm
+      position: {x: 0.000000076293944, y: -0.000000114440915, z: 0.29110098}
+      rotation: {x: -0.024131807, y: -0.0045335284, z: 0.2639715, w: 0.9642179}
+      scale: {x: 0.9999999, y: 0.99999994, z: 0.9999999}
+    - name: Rec:Solving:LeftHand
+      parentName: Rec:Solving:LeftForeArm
+      position: {x: -0.000000057220458, y: 0.00000036239624, z: 0.20784137}
+      rotation: {x: 0.056228854, y: -0.0776549, z: 0.004957498, w: 0.99538106}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: Rec:Solving:LeftHandMiddle1
+      parentName: Rec:Solving:LeftHand
+      position: {x: -0.000000038146972, y: -0.00000022888183, z: 0.08231491}
+      rotation: {x: 0.015272979, y: 0.07590906, z: -0.0074423873, w: 0.99697006}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1}
+    - name: Rec:Solving:LeftHandMiddle2
+      parentName: Rec:Solving:LeftHandMiddle1
+      position: {x: -0.000000019073486, y: -0.0000004673004, z: 0.043567017}
+      rotation: {x: -0.0000012964002, y: 0.032523733, z: -0.0000032086373, w: 0.999471}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: Rec:Solving:LeftHandMiddle3
+      parentName: Rec:Solving:LeftHandMiddle2
+      position: {x: -0.000000076293944, y: -0.00000036239624, z: 0.028781356}
+      rotation: {x: 0.000011760116, y: 0.037486967, z: 0.00000029254082, w: 0.99929714}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:LeftHandMiddle4
+      parentName: Rec:Solving:LeftHandMiddle3
+      position: {x: -0.00000022888183, y: 0.00000050544736, z: 0.016417332}
+      rotation: {x: 0.0000000037252903, y: -0.000000024680048, z: -0.0000000055879354, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:LeftHandMiddle4_end
+      parentName: Rec:Solving:LeftHandMiddle4
+      position: {x: -0, y: 0.016417451, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:LeftHandRing
+      parentName: Rec:Solving:LeftHand
+      position: {x: 0.0023493003, y: -0.011210651, z: 0.0023493194}
+      rotation: {x: 0.06372487, y: 0.017236728, z: 0.057560194, w: 0.99615705}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: Rec:Solving:LeftHandRing1
+      parentName: Rec:Solving:LeftHandRing
+      position: {x: -0.000000076293944, y: 0.000000029802322, z: 0.07238342}
+      rotation: {x: -0.018208016, y: 0.19180436, z: 0.0035592886, w: 0.98125786}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: Rec:Solving:LeftHandRing2
+      parentName: Rec:Solving:LeftHandRing1
+      position: {x: -0.000000021457671, y: -0.00000011205673, z: 0.040338993}
+      rotation: {x: -0.045726217, y: -0.14164151, z: 0.013490251, w: 0.9887694}
+      scale: {x: 1.0000001, y: 0.9999999, z: 1}
+    - name: Rec:Solving:LeftHandRing3
+      parentName: Rec:Solving:LeftHandRing2
+      position: {x: 0.000000076293944, y: 0.0000000166893, z: 0.028281478}
+      rotation: {x: 0.000008683646, y: 0.03749416, z: 0.00000072643115, w: 0.9992969}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: Rec:Solving:LeftHandRing4
+      parentName: Rec:Solving:LeftHandRing3
+      position: {x: -0, y: 0.00000016927719, z: 0.016323127}
+      rotation: {x: 0.70400524, y: -0.0000023059536, z: -0.00000016933473, w: 0.7101948}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:LeftHandRing4_end
+      parentName: Rec:Solving:LeftHandRing4
+      position: {x: -0, y: 0.0163231, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:LeftHandPinky
+      parentName: Rec:Solving:LeftHandRing
+      position: {x: 0.0023492621, y: -0.011210873, z: 0.002349167}
+      rotation: {x: 0.06601428, y: 0.031346254, z: 0.08503268, w: 0.9936946}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: Rec:Solving:LeftHandPinky1
+      parentName: Rec:Solving:LeftHandPinky
+      position: {x: -0.000000057220458, y: -0.0000003528595, z: 0.060474586}
+      rotation: {x: -0.08209633, y: 0.031557575, z: 0.0097704325, w: 0.9960768}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: Rec:Solving:LeftHandPinky2
+      parentName: Rec:Solving:LeftHandPinky1
+      position: {x: -0.000000076293944, y: 0.000000085830685, z: 0.0334144}
+      rotation: {x: 0.0000025406464, y: 0.02859679, z: 0.0000014351672, w: 0.99959105}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:LeftHandPinky3
+      parentName: Rec:Solving:LeftHandPinky2
+      position: {x: -0.000000038146972, y: 0.0000002670288, z: 0.02091667}
+      rotation: {x: 0.000007318225, y: 0.033459503, z: 0.0000025536067, w: 0.9994401}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:LeftHandPinky4
+      parentName: Rec:Solving:LeftHandPinky3
+      position: {x: -0.0000000047683715, y: 0.00000042915343, z: 0.015058594}
+      rotation: {x: -0.00000003911555, y: 0.00000001658918, z: 9.3132246e-10, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: Rec:Solving:LeftHandPinky4_end
+      parentName: Rec:Solving:LeftHandPinky4
+      position: {x: -0, y: 0.015058769, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:LeftHandIndex
+      parentName: Rec:Solving:LeftHand
+      position: {x: 0.0023493194, y: 0.01120985, z: 0.0023492048}
+      rotation: {x: -0.09606705, y: 0.009881899, z: 0.06719774, w: 0.99305487}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:LeftHandIndex1
+      parentName: Rec:Solving:LeftHandIndex
+      position: {x: -0.000000038146972, y: 0.0000003147125, z: 0.0788858}
+      rotation: {x: -0.23240489, y: 0.048552487, z: 0.019116526, w: 0.9712184}
+      scale: {x: 0.9999999, y: 1, z: 1}
+    - name: Rec:Solving:LeftHandIndex2
+      parentName: Rec:Solving:LeftHandIndex1
+      position: {x: 0.000000047683713, y: -0.00000041007993, z: 0.04248509}
+      rotation: {x: 0.000010117884, y: 0.030148271, z: 0.0000001303851, w: 0.99954545}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:LeftHandIndex3
+      parentName: Rec:Solving:LeftHandIndex2
+      position: {x: -0.000000019073486, y: 0.0000002670288, z: 0.025225753}
+      rotation: {x: 0.00000012584674, y: 0.040861875, z: 0.00000023877604, w: 0.9991649}
+      scale: {x: 0.9999999, y: 1, z: 0.99999994}
+    - name: Rec:Solving:LeftHandIndex4
+      parentName: Rec:Solving:LeftHandIndex3
+      position: {x: 0.000000076293944, y: -0.000000038146972, z: 0.014926758}
+      rotation: {x: 0.000000043772157, y: -0.0000000018626451, z: -0.0000000037252903, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: Rec:Solving:LeftHandIndex4_end
+      parentName: Rec:Solving:LeftHandIndex4
+      position: {x: -0, y: 0.014926667, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:LeftHandThumb1
+      parentName: Rec:Solving:LeftHandIndex
+      position: {x: 0.007048149, y: 0.011210833, z: 0.0023493194}
+      rotation: {x: -0.16918507, y: 0.14702816, z: -0.5437064, w: 0.80879074}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: Rec:Solving:LeftHandThumb2
+      parentName: Rec:Solving:LeftHandThumb1
+      position: {x: -0.00000036239624, y: -0.000000104904174, z: 0.049858868}
+      rotation: {x: 0.20624916, y: 0.0093479585, z: 0.009159062, w: 0.978412}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:LeftHandThumb3
+      parentName: Rec:Solving:LeftHandThumb2
+      position: {x: -0.000000019073486, y: -0.000000076293944, z: 0.035566233}
+      rotation: {x: 0.0000011622903, y: 0.04041217, z: 0.00000013690439, w: 0.9991832}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: Rec:Solving:LeftHandThumb4
+      parentName: Rec:Solving:LeftHandThumb3
+      position: {x: 0.000000038146972, y: -0.000000028610229, z: 0.020446396}
+      rotation: {x: 0.7040153, y: 0.0000059269346, z: -0.0000023675486, w: 0.7101849}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:LeftHandThumb4_end
+      parentName: Rec:Solving:LeftHandThumb4
+      position: {x: -0, y: 0.020446328, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:RightUpLeg
+      parentName: Rec:Solving:Hips
+      position: {x: -0.08728536, y: 0.00000031948088, z: -0.000000019073486}
+      rotation: {x: 0.09720585, y: -0.005210463, z: 0.08847664, w: 0.9913101}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:RightLeg
+      parentName: Rec:Solving:RightUpLeg
+      position: {x: -0.000000044703484, y: 0.000000026226044, z: -0.36281046}
+      rotation: {x: -0.16522372, y: 0.0000000011803762, z: 0.00000000247879, w: 0.9862561}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: Rec:Solving:RightFoot
+      parentName: Rec:Solving:RightLeg
+      position: {x: -0.00000006601214, y: 0.00000013828277, z: -0.35578373}
+      rotation: {x: -0.103908405, y: -0.013748125, z: 0.09456384, w: 0.98998576}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:RightToeBase
+      parentName: Rec:Solving:RightFoot
+      position: {x: -0.00000000461936, y: 0.15373947, z: -0.00000018835067}
+      rotation: {x: 0.31162217, y: 0.000000001960254, z: 0.00000001127146, w: 0.9502061}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Rec:Solving:RightToeBaseEnd
+      parentName: Rec:Solving:RightToeBase
+      position: {x: 0.000000084936616, y: 0.054366395, z: 0}
+      rotation: {x: 0.0000000018626451, y: -0.0000000018626451, z: -2.3283064e-10, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:RightToeBaseEnd_end
+      parentName: Rec:Solving:RightToeBaseEnd
+      position: {x: -0, y: 0.054366436, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:LeftUpLeg
+      parentName: Rec:Solving:Hips
+      position: {x: 0.08728539, y: -0.000000085830685, z: -0.000000028610229}
+      rotation: {x: 0.11932057, y: -0.05325237, z: -0.052855503, w: 0.9900167}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: Rec:Solving:LeftLeg
+      parentName: Rec:Solving:LeftUpLeg
+      position: {x: -0.000000007152557, y: -0.0000003862381, z: -0.36281055}
+      rotation: {x: -0.19016159, y: 0.0000000018972648, z: -0.0000000016601067, w: 0.9817528}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:LeftFoot
+      parentName: Rec:Solving:LeftLeg
+      position: {x: 0.000000032186506, y: 0.00000012397766, z: -0.35578376}
+      rotation: {x: -0.095749505, y: 0.089811325, z: -0.101406015, w: 0.98614544}
+      scale: {x: 0.9999999, y: 1.0000001, z: 1.0000001}
+    - name: Rec:Solving:LeftToeBase
+      parentName: Rec:Solving:LeftFoot
+      position: {x: 0.000000043958426, y: 0.15373969, z: 0.00000024318695}
+      rotation: {x: 0.27678695, y: -0.000000014537816, z: 6.057499e-11, w: 0.96093136}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: Rec:Solving:LeftToeBaseEnd
+      parentName: Rec:Solving:LeftToeBase
+      position: {x: 0.00000015817582, y: 0.05905407, z: -0.000000021457671}
+      rotation: {x: 0, y: 0, z: 0.0000000071013346, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Rec:Solving:LeftToeBaseEnd_end
+      parentName: Rec:Solving:LeftToeBaseEnd
+      position: {x: -0, y: 0.05905468, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 3
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

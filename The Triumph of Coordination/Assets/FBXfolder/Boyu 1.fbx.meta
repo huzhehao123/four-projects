@@ -1,0 +1,1419 @@
+fileFormatVersion: 2
+guid: f6cf02c7ce502394f8f00678ff7c720e
+ModelImporter:
+  serializedVersion: 24200
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: "\nClip 'Boyu|MC_Training011_mcp' has import animation
+      warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Boyu:Solving:Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\t'Boyu:Solving:Neck1'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'Boyu:Solving:RightHandRing'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'Boyu:Solving:RightHandRing1'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'Boyu:Solving:RightHandPinky'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'Boyu:Solving:RightHandIndex'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'Boyu:Solving:RightHandThumb1'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'Boyu:Solving:LeftHandRing'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'Boyu:Solving:LeftHandRing1'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'Boyu:Solving:LeftHandPinky'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'Boyu:Solving:LeftHandIndex'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'Boyu:Solving:LeftHandThumb1'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n"
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Boyu|MC_Training011_mcp
+      takeName: Boyu|MC_Training011_mcp
+      internalID: -6929308343515023060
+      firstFrame: 0
+      lastFrame: 1608
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human:
+    - boneName: Boyu:Solving:Hips
+      humanName: Hips
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:LeftUpLeg
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:RightUpLeg
+      humanName: RightUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:LeftLeg
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:RightLeg
+      humanName: RightLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:LeftFoot
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:RightFoot
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:Spine
+      humanName: Spine
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:Spine1
+      humanName: Chest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:Neck
+      humanName: Neck
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:Head
+      humanName: Head
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:LeftShoulder
+      humanName: LeftShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:RightShoulder
+      humanName: RightShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:LeftArm
+      humanName: LeftUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:RightArm
+      humanName: RightUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:LeftForeArm
+      humanName: LeftLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:RightForeArm
+      humanName: RightLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:LeftHand
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:RightHand
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:LeftToeBase
+      humanName: LeftToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:RightToeBase
+      humanName: RightToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:LeftHandIndex1
+      humanName: Left Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:LeftHandIndex2
+      humanName: Left Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:LeftHandIndex3
+      humanName: Left Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:LeftHandThumb2
+      humanName: Left Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:LeftHandThumb3
+      humanName: Left Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:LeftHandThumb4
+      humanName: Left Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:LeftHandMiddle1
+      humanName: Left Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:LeftHandMiddle2
+      humanName: Left Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:LeftHandMiddle3
+      humanName: Left Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:LeftHandPinky1
+      humanName: Left Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:LeftHandPinky2
+      humanName: Left Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:LeftHandPinky3
+      humanName: Left Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:LeftHandRing2
+      humanName: Left Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:LeftHandRing3
+      humanName: Left Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:LeftHandRing4
+      humanName: Left Little Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:RightHandIndex1
+      humanName: Right Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:RightHandIndex2
+      humanName: Right Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:RightHandIndex3
+      humanName: Right Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:RightHandThumb2
+      humanName: Right Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:RightHandThumb3
+      humanName: Right Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:RightHandThumb4
+      humanName: Right Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:RightHandMiddle1
+      humanName: Right Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:RightHandMiddle2
+      humanName: Right Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:RightHandMiddle3
+      humanName: Right Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:RightHandPinky1
+      humanName: Right Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:RightHandPinky2
+      humanName: Right Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:RightHandPinky3
+      humanName: Right Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:RightHandRing2
+      humanName: Right Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:RightHandRing3
+      humanName: Right Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:RightHandRing4
+      humanName: Right Little Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Boyu:Solving:Spine2
+      humanName: UpperChest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    skeleton:
+    - name: Boyu 1(Clone)
+      parentName: 
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.000000037748947, y: 0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:Hips
+      parentName: Boyu 1(Clone)
+      position: {x: 1.2330819, y: 0.82189435, z: 3.8904195}
+      rotation: {x: -0.68762445, y: 0.053854212, z: 0.029037965, w: 0.72348404}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: Boyu:Labeling:Spine
+      parentName: Boyu:Labeling:Hips
+      position: {x: 0.000000052452087, y: 0.00000058174135, z: 0.1870616}
+      rotation: {x: -0.04759565, y: 0.025013156, z: -0.090974875, w: 0.9944006}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:Head
+      parentName: Boyu:Labeling:Spine
+      position: {x: -0.000000114440915, y: -0.00000024318695, z: 0.37154496}
+      rotation: {x: 0.047386557, y: -0.10403935, z: 0.14255504, w: 0.98316246}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:Head_End
+      parentName: Boyu:Labeling:Head
+      position: {x: -0, y: -0.00000042915343, z: 0.10910566}
+      rotation: {x: 4.656614e-10, y: 0.0000000037252903, z: 0.0000000038417056, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: Boyu:Labeling:Head_End_end
+      parentName: Boyu:Labeling:Head_End
+      position: {x: -0, y: 0.10910562, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:LeftShoulder
+      parentName: Boyu:Labeling:Spine
+      position: {x: -0.00000012397766, y: 0.0014912796, z: 0.24091373}
+      rotation: {x: -0.24930264, y: 0.53815484, z: -0.34533408, w: 0.72731143}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1}
+    - name: Boyu:Labeling:Boyu_cluster2
+      parentName: Boyu:Labeling:LeftShoulder
+      position: {x: -0.06002076, y: 0.070699826, z: 0.07573099}
+      rotation: {x: -0.22011352, y: -0.57499534, z: 0.05289365, w: 0.7862141}
+      scale: {x: 1.0000002, y: 1.0000001, z: 1.0000002}
+    - name: Boyu:Labeling:Boyu_cluster2_end
+      parentName: Boyu:Labeling:Boyu_cluster2
+      position: {x: -0, y: 0.08994177, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:LeftArm
+      parentName: Boyu:Labeling:LeftShoulder
+      position: {x: -0.000000038146972, y: 0.000000038146972, z: 0.17988344}
+      rotation: {x: -0.32048237, y: 0.59410524, z: 0.24475119, w: 0.69600785}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:LeftForeArm
+      parentName: Boyu:Labeling:LeftArm
+      position: {x: 0.000000095367426, y: 0.000000333786, z: 0.2579712}
+      rotation: {x: -0.2083152, y: -0.014492043, z: -0.06787019, w: 0.9755965}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Boyu:Labeling:LeftHand
+      parentName: Boyu:Labeling:LeftForeArm
+      position: {x: -0.00000020980835, y: 0.000000095367426, z: 0.2092482}
+      rotation: {x: 0.112176225, y: -0.10581221, z: 0.012014195, w: 0.9879656}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: Boyu:Labeling:LeftHandMiddle1
+      parentName: Boyu:Labeling:LeftHand
+      position: {x: -0.000000076293944, y: 0.00000010848045, z: 0.090326115}
+      rotation: {x: 0.058949374, y: 0.13174061, z: -0.007848438, w: 0.9894988}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: Boyu:Labeling:LeftHandMiddle2
+      parentName: Boyu:Labeling:LeftHandMiddle1
+      position: {x: -0, y: 0.00000006198883, z: 0.047665786}
+      rotation: {x: 0, y: -0.14533554, z: -0, w: 0.98938245}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:LeftHandMiddle3
+      parentName: Boyu:Labeling:LeftHandMiddle2
+      position: {x: 0.000000038146972, y: 0.00000019073485, z: 0.030862045}
+      rotation: {x: -6.4120825e-10, y: 0.053661842, z: 0.0000000018653332, w: 0.9985592}
+      scale: {x: 0.9999999, y: 0.9999999, z: 0.9999999}
+    - name: Boyu:Labeling:LeftHandMiddle4
+      parentName: Boyu:Labeling:LeftHandMiddle3
+      position: {x: -0.000000038146972, y: 0.00000015258789, z: 0.018597037}
+      rotation: {x: 0.0000000015133993, y: 0.0000000011350494, z: 1.110223e-16, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Boyu:Labeling:LeftHandMiddle4_end
+      parentName: Boyu:Labeling:LeftHandMiddle4
+      position: {x: -0, y: 0.018596977, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:LeftHandRing
+      parentName: Boyu:Labeling:LeftHand
+      position: {x: 0.0023246002, y: -0.008248726, z: 0.002324562}
+      rotation: {x: 0.09999321, y: 0.027630946, z: -0.10494845, w: 0.98905194}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:LeftHandRing1
+      parentName: Boyu:Labeling:LeftHandRing
+      position: {x: 0.000000057220458, y: -0.000000038146972, z: 0.07991792}
+      rotation: {x: -0.19425812, y: 0.16045246, z: 0.032226235, w: 0.9672023}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: Boyu:Labeling:LeftHandRing2
+      parentName: Boyu:Labeling:LeftHandRing1
+      position: {x: -0.000000085830685, y: 0.00000019073485, z: 0.04441555}
+      rotation: {x: 0.00000051473415, y: -0.38754112, z: -0.00000021821897, w: 0.9218524}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: Boyu:Labeling:LeftHandRing3
+      parentName: Boyu:Labeling:LeftHandRing2
+      position: {x: 0.000000038146972, y: 0.00000020980835, z: 0.030208549}
+      rotation: {x: -0.0000013434387, y: 0.02649586, z: -0.00000003540269, w: 0.9996489}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:LeftHandRing4
+      parentName: Boyu:Labeling:LeftHandRing3
+      position: {x: -0.000000076293944, y: -0.000000019073486, z: 0.018489951}
+      rotation: {x: -0.0000000018626454, y: 9.313226e-10, z: -0.0000000037252907, w: 1}
+      scale: {x: 0.9999999, y: 0.9999999, z: 0.9999999}
+    - name: Boyu:Labeling:LeftHandRing4_end
+      parentName: Boyu:Labeling:LeftHandRing4
+      position: {x: -0, y: 0.018490097, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:LeftHandPinky
+      parentName: Boyu:Labeling:LeftHandRing
+      position: {x: 0.0023246193, y: -0.008248634, z: 0.0023245239}
+      rotation: {x: 0.054358516, y: 0.081509784, z: 0.19918332, w: 0.9750525}
+      scale: {x: 0.99999994, y: 1, z: 1.0000001}
+    - name: Boyu:Labeling:LeftHandPinky1
+      parentName: Boyu:Labeling:LeftHandPinky
+      position: {x: -0.00000012397766, y: 0.000000009536743, z: 0.06737114}
+      rotation: {x: 0.0021171032, y: -0.058001492, z: 0.00012300248, w: 0.99831426}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: Boyu:Labeling:LeftHandPinky2
+      parentName: Boyu:Labeling:LeftHandPinky1
+      position: {x: -0.00000023841858, y: 0.00000025749205, z: 0.036070023}
+      rotation: {x: 0.0000006574331, y: -0.19756302, z: -0.00000012754391, w: 0.9802902}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: Boyu:Labeling:LeftHandPinky3
+      parentName: Boyu:Labeling:LeftHandPinky2
+      position: {x: -0.000000095367426, y: -0.000000085830685, z: 0.023192711}
+      rotation: {x: -0.0000008419535, y: -0.0094755795, z: 0.000000007450915, w: 0.9999551}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:LeftHandPinky4
+      parentName: Boyu:Labeling:LeftHandPinky3
+      position: {x: 0.000000038146972, y: 0.00000028610228, z: 0.017057648}
+      rotation: {x: -0.000000035390254, y: 0.000000020954758, z: -0.000000001862645, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:LeftHandPinky4_end
+      parentName: Boyu:Labeling:LeftHandPinky4
+      position: {x: -0, y: 0.017057918, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:LeftHandIndex
+      parentName: Boyu:Labeling:LeftHand
+      position: {x: 0.002324562, y: 0.008248871, z: 0.0023246002}
+      rotation: {x: -0.10790796, y: 0.022902753, z: 0.07616944, w: 0.99097407}
+      scale: {x: 1, y: 0.9999999, z: 1}
+    - name: Boyu:Labeling:LeftHandIndex1
+      parentName: Boyu:Labeling:LeftHandIndex
+      position: {x: 0.000000057220458, y: -0.000000076293944, z: 0.087805785}
+      rotation: {x: 0.19058867, y: 0.06984513, z: -0.013596071, w: 0.97908777}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1}
+    - name: Boyu:Labeling:LeftHandIndex2
+      parentName: Boyu:Labeling:LeftHandIndex1
+      position: {x: 0.000000114440915, y: 0.00000023841858, z: 0.04621572}
+      rotation: {x: 0.00000084760444, y: 0.13216218, z: 0.00000011462684, w: 0.9912281}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:LeftHandIndex3
+      parentName: Boyu:Labeling:LeftHandIndex2
+      position: {x: 0.00000019073485, y: 0.00000017166137, z: 0.027720623}
+      rotation: {x: -0.0000009085993, y: -0.119902514, z: 0.000000108114904, w: 0.9927857}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: Boyu:Labeling:LeftHandIndex4
+      parentName: Boyu:Labeling:LeftHandIndex3
+      position: {x: 0.00000019073485, y: -0.000000014305114, z: 0.016908374}
+      rotation: {x: 0.00000006845221, y: 0.0000000045401976, z: -4.6566123e-10, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Boyu:Labeling:LeftHandIndex4_end
+      parentName: Boyu:Labeling:LeftHandIndex4
+      position: {x: -0, y: 0.016908292, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:LeftHandThumb1
+      parentName: Boyu:Labeling:LeftHandIndex
+      position: {x: 0.0069738007, y: 0.008248386, z: 0.0023242568}
+      rotation: {x: -0.17637262, y: 0.120836586, z: -0.5211583, w: 0.8262477}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:LeftHandThumb2
+      parentName: Boyu:Labeling:LeftHandThumb1
+      position: {x: 0.000000038146972, y: -0.000000047683713, z: 0.058489412}
+      rotation: {x: 0.19301692, y: 0.039359234, z: -0.0077492725, w: 0.98037505}
+      scale: {x: 1, y: 0.99999994, z: 1.0000001}
+    - name: Boyu:Labeling:LeftHandThumb3
+      parentName: Boyu:Labeling:LeftHandThumb2
+      position: {x: -0.0000002479553, y: -0.000000057220458, z: 0.038187485}
+      rotation: {x: 0.00000051610436, y: 0.40776005, z: 0.0000002141935, w: 0.91308916}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1}
+    - name: Boyu:Labeling:LeftHandThumb4
+      parentName: Boyu:Labeling:LeftHandThumb3
+      position: {x: -0.00000017166137, y: 0.000000038146972, z: 0.023160696}
+      rotation: {x: 0.00000001024455, y: 0.000000012572855, z: -0.000000011175873, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Boyu:Labeling:LeftHandThumb4_end
+      parentName: Boyu:Labeling:LeftHandThumb4
+      position: {x: -0, y: 0.023160707, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:RightShoulder
+      parentName: Boyu:Labeling:Spine
+      position: {x: -0.00000012397766, y: 0.0014912796, z: 0.24091373}
+      rotation: {x: -0.21718922, y: -0.6379843, z: 0.3926367, w: 0.62581265}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:RightArm
+      parentName: Boyu:Labeling:RightShoulder
+      position: {x: -0.00000025987626, y: 0.000000095367426, z: 0.17988351}
+      rotation: {x: -0.32161283, y: -0.5278573, z: -0.28176975, w: 0.73385125}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: Boyu:Labeling:RightForeArm
+      parentName: Boyu:Labeling:RightArm
+      position: {x: -0.000000038146972, y: -0.00000011727214, z: 0.2579714}
+      rotation: {x: -0.09016937, y: -0.004910999, z: -0.054161392, w: 0.9944405}
+      scale: {x: 0.9999999, y: 0.99999994, z: 0.99999994}
+    - name: Boyu:Labeling:RightHand
+      parentName: Boyu:Labeling:RightForeArm
+      position: {x: 0.000000038146972, y: -0.00000013828277, z: 0.20924835}
+      rotation: {x: -0.018860955, y: 0.21135303, z: 0.00407925, w: 0.9772193}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: Boyu:Labeling:RightHandMiddle1
+      parentName: Boyu:Labeling:RightHand
+      position: {x: 0.000000038146972, y: 0.00000014994293, z: 0.083852954}
+      rotation: {x: 0.043865062, y: -0.17487773, z: 0.0077990755, w: 0.9835816}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:RightHandMiddle2
+      parentName: Boyu:Labeling:RightHandMiddle1
+      position: {x: 0.000000028610229, y: -0.0000000500679, z: 0.044191036}
+      rotation: {x: 0.0000000016525779, y: -0.1654064, z: -0.000000002596909, w: 0.98622555}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: Boyu:Labeling:RightHandMiddle3
+      parentName: Boyu:Labeling:RightHandMiddle2
+      position: {x: -0.000000009536743, y: -0.000000166893, z: 0.028614998}
+      rotation: {x: 0.0000000021487012, y: -0.2211973, z: 4.774893e-10, w: 0.9752291}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: Boyu:Labeling:RightHandMiddle4
+      parentName: Boyu:Labeling:RightHandMiddle3
+      position: {x: -0.0000000667572, y: 0.0000000333786, z: 0.017247505}
+      rotation: {x: 0.0000000011641533, y: 4.656613e-10, z: 9.313226e-10, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:RightHandMiddle4_end
+      parentName: Boyu:Labeling:RightHandMiddle4
+      position: {x: -0, y: 0.01724751, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:RightHandRing
+      parentName: Boyu:Labeling:RightHand
+      position: {x: -0.002324562, y: -0.007647651, z: 0.002324562}
+      rotation: {x: 0.09405191, y: -0.021972794, z: 0.062088285, w: 0.9933864}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:RightHandRing1
+      parentName: Boyu:Labeling:RightHandRing
+      position: {x: 0.000000057220458, y: -0.0000001001358, z: 0.07415806}
+      rotation: {x: -0.15355946, y: -0.21269211, z: -0.033867456, w: 0.964383}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: Boyu:Labeling:RightHandRing2
+      parentName: Boyu:Labeling:RightHandRing1
+      position: {x: 0.0000000667572, y: -0.00000034332274, z: 0.041196976}
+      rotation: {x: -0.0000008459951, y: 0.12284636, z: -0.000000109796375, w: 0.9924257}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: Boyu:Labeling:RightHandRing3
+      parentName: Boyu:Labeling:RightHandRing2
+      position: {x: -0.0000000333786, y: 0.00000006198883, z: 0.028020248}
+      rotation: {x: 0.000000961286, y: -0.15925144, z: -0.00000015801315, w: 0.9872381}
+      scale: {x: 0.9999999, y: 1, z: 0.99999994}
+    - name: Boyu:Labeling:RightHandRing4
+      parentName: Boyu:Labeling:RightHandRing3
+      position: {x: -0.000000047683713, y: 0.00000018596648, z: 0.017148342}
+      rotation: {x: 0.0000000782311, y: 0.0000000073341653, z: -1.1641532e-10, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:RightHandRing4_end
+      parentName: Boyu:Labeling:RightHandRing4
+      position: {x: -0, y: 0.017148389, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:RightHandPinky
+      parentName: Boyu:Labeling:RightHandRing
+      position: {x: -0.0023246193, y: -0.007647624, z: 0.0023244857}
+      rotation: {x: 0.048733506, y: -0.06759405, z: -0.16061288, w: 0.98349357}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: Boyu:Labeling:RightHandPinky1
+      parentName: Boyu:Labeling:RightHandPinky
+      position: {x: -0.000000076293944, y: 0, z: 0.062521055}
+      rotation: {x: 0.028962225, y: -0.051983196, z: 0.0015082732, w: 0.99822676}
+      scale: {x: 1, y: 0.99999994, z: 1.0000001}
+    - name: Boyu:Labeling:RightHandPinky2
+      parentName: Boyu:Labeling:RightHandPinky1
+      position: {x: -0, y: 0.000000059604645, z: 0.033437308}
+      rotation: {x: 0.00000028493687, y: 0.12626481, z: 0.00000003661463, w: 0.9919966}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: Boyu:Labeling:RightHandPinky3
+      parentName: Boyu:Labeling:RightHandPinky2
+      position: {x: 0.000000038146972, y: 0.000000035762785, z: 0.021503342}
+      rotation: {x: 0.0000012003951, y: -0.06721099, z: -0.00000008867613, w: 0.9977388}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: Boyu:Labeling:RightHandPinky4
+      parentName: Boyu:Labeling:RightHandPinky3
+      position: {x: -0.000000038146972, y: -0.00000006437301, z: 0.01582014}
+      rotation: {x: 0.000000008847564, y: -0.000000009313227, z: 0.0000000020954758, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:RightHandPinky4_end
+      parentName: Boyu:Labeling:RightHandPinky4
+      position: {x: -0, y: 0.015820138, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:RightHandIndex
+      parentName: Boyu:Labeling:RightHand
+      position: {x: -0.0023246002, y: 0.007647792, z: 0.002324562}
+      rotation: {x: -0.114960246, y: -0.031015681, z: -0.09000547, w: 0.9887979}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: Boyu:Labeling:RightHandIndex1
+      parentName: Boyu:Labeling:RightHandIndex
+      position: {x: 0.000000114440915, y: 0.000000114440915, z: 0.08150848}
+      rotation: {x: 0.2298588, y: -0.08149602, z: 0.019319687, w: 0.9696134}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:RightHandIndex2
+      parentName: Boyu:Labeling:RightHandIndex1
+      position: {x: -0.000000038146972, y: -0.0000000047683715, z: 0.042839754}
+      rotation: {x: 0.0000005041716, y: -0.45161358, z: -0.0000002520858, w: 0.89221364}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Boyu:Labeling:RightHandIndex3
+      parentName: Boyu:Labeling:RightHandIndex2
+      position: {x: -0.000000114440915, y: 0.000000007152557, z: 0.025699252}
+      rotation: {x: -0.0000014411057, y: 0.0751483, z: -0.00000010437045, w: 0.9971724}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: Boyu:Labeling:RightHandIndex4
+      parentName: Boyu:Labeling:RightHandIndex3
+      position: {x: -0.000000057220458, y: 0.000000026226044, z: 0.015681325}
+      rotation: {x: -0.0000000372529, y: -0.000000005122274, z: -0.000000001164153, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: Boyu:Labeling:RightHandIndex4_end
+      parentName: Boyu:Labeling:RightHandIndex4
+      position: {x: -0, y: 0.015681356, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:RightHandThumb1
+      parentName: Boyu:Labeling:RightHandIndex
+      position: {x: -0.0069738007, y: 0.0076481295, z: 0.0023246002}
+      rotation: {x: -0.1612619, y: -0.14096828, z: 0.5801821, w: 0.7858189}
+      scale: {x: 0.9999999, y: 0.99999994, z: 1}
+    - name: Boyu:Labeling:RightHandThumb2
+      parentName: Boyu:Labeling:RightHandThumb1
+      position: {x: 0.000000019073486, y: 0.000000038146972, z: 0.054324284}
+      rotation: {x: 0.11933532, y: 0.022367124, z: -0.0026887457, w: 0.9925984}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:RightHandThumb3
+      parentName: Boyu:Labeling:RightHandThumb2
+      position: {x: 0.000000076293944, y: 0, z: 0.035420798}
+      rotation: {x: -0.0000005020523, y: -0.27687514, z: 0.00000006493731, w: 0.9609059}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: Boyu:Labeling:RightHandThumb4
+      parentName: Boyu:Labeling:RightHandThumb3
+      position: {x: 0.00000037193297, y: 0, z: 0.021480065}
+      rotation: {x: 0.0000000661239, y: -0.0000000018626454, z: -0.000000018626451, w: 1}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: Boyu:Labeling:RightHandThumb4_end
+      parentName: Boyu:Labeling:RightHandThumb4
+      position: {x: -0, y: 0.0214801, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:LeftUpLeg
+      parentName: Boyu:Labeling:Hips
+      position: {x: 0.09499629, y: 0.0000006055832, z: -0.0000000333786}
+      rotation: {x: -0.0880854, y: -0.0625403, z: -0.05838701, w: 0.9924317}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: Boyu:Labeling:LeftLeg
+      parentName: Boyu:Labeling:LeftUpLeg
+      position: {x: 0.0000000333786, y: -0.00000012516975, z: -0.39208862}
+      rotation: {x: 0.06183226, y: -0.000000001381893, z: 5.248733e-10, w: 0.9980866}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: Boyu:Labeling:LeftFoot
+      parentName: Boyu:Labeling:LeftLeg
+      position: {x: -0.000000024437904, y: -0.00000017732381, z: -0.37905753}
+      rotation: {x: -0.03699279, y: 0.1268291, z: -0.029733121, w: 0.9907885}
+      scale: {x: 1.0000001, y: 0.99999994, z: 1}
+    - name: Boyu:Labeling:LeftToeBase
+      parentName: Boyu:Labeling:LeftFoot
+      position: {x: -0.00000021159649, y: 0.11880517, z: -0.000000088214875}
+      rotation: {x: 0.97928333, y: -7.132683e-10, z: 0.0000000045173674, w: -0.20249489}
+      scale: {x: 1, y: 1, z: 0.9999999}
+    - name: Boyu:Labeling:LeftToeEnd
+      parentName: Boyu:Labeling:LeftToeBase
+      position: {x: -0.00000011384487, y: 0.071155876, z: -0.00000004529953}
+      rotation: {x: 0.0000000069849193, y: -0.0000000023283067, z: 6.0850896e-25, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:LeftToeEnd_end
+      parentName: Boyu:Labeling:LeftToeEnd
+      position: {x: -0, y: 0.07115583, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:RightUpLeg
+      parentName: Boyu:Labeling:Hips
+      position: {x: -0.09499622, y: 0.00000033855437, z: 0.000000023841856}
+      rotation: {x: -0.10058469, y: 0.02284693, z: 0.007822702, w: 0.9946354}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Labeling:RightLeg
+      parentName: Boyu:Labeling:RightUpLeg
+      position: {x: 0.00000007390976, y: -0.00000014781952, z: -0.39208868}
+      rotation: {x: 0.03637038, y: -0.0000000025628333, z: -0.0000000044267114, w: 0.9993384}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.99999994}
+    - name: Boyu:Labeling:RightFoot
+      parentName: Boyu:Labeling:RightLeg
+      position: {x: -0.000000029504298, y: 0.00000013023615, z: -0.37905753}
+      rotation: {x: -0.026870979, y: -0.049651574, z: -0.028701885, w: 0.9979924}
+      scale: {x: 1, y: 0.9999998, z: 1}
+    - name: Boyu:Labeling:RightToeBase
+      parentName: Boyu:Labeling:RightFoot
+      position: {x: 0.000000017359852, y: 0.11880562, z: -0.00000015258789}
+      rotation: {x: 0.08869721, y: 1.1687597e-10, z: 0.0000000014609496, w: 0.99605864}
+      scale: {x: 1, y: 1, z: 0.9999999}
+    - name: Boyu:Labeling:RightToeEnd
+      parentName: Boyu:Labeling:RightToeBase
+      position: {x: 0.000000036358834, y: 0.071155615, z: 0.0000000047683715}
+      rotation: {x: 6.693881e-10, y: -1.1641532e-10, z: -3.783498e-10, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Boyu:Labeling:RightToeEnd_end
+      parentName: Boyu:Labeling:RightToeEnd
+      position: {x: -0, y: 0.07115583, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:Hips
+      parentName: Boyu 1(Clone)
+      position: {x: 0, y: 0.82189125, z: -0.00000017636752}
+      rotation: {x: -0.007299868, y: -0.7098671, z: -0.7038531, w: 0.025026474}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: Boyu:Solving:Spine
+      parentName: Boyu:Solving:Hips
+      position: {x: 0.000000104904174, y: 0.00000027179718, z: 0.09833905}
+      rotation: {x: 0.08640965, y: -0.021470975, z: -0.012814577, w: 0.9959459}
+      scale: {x: 0.9999999, y: 1, z: 1}
+    - name: Boyu:Solving:Spine1
+      parentName: Boyu:Solving:Spine
+      position: {x: -0.0000000667572, y: 0.00000030517577, z: 0.098339126}
+      rotation: {x: -0.04432657, y: -0.022959927, z: -0.009902422, w: 0.99870414}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: Boyu:Solving:Spine2
+      parentName: Boyu:Solving:Spine1
+      position: {x: 0.000000027418135, y: 0.000000057220458, z: 0.09833904}
+      rotation: {x: -0.06405624, y: 0.021989765, z: -0.011864205, w: 0.99763346}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: Boyu:Solving:Spine3
+      parentName: Boyu:Solving:Spine2
+      position: {x: 0.0000000166893, y: 0.00000035583972, z: 0.09833909}
+      rotation: {x: -0.02047903, y: 0.02248635, z: -0.01089373, w: 0.99947804}
+      scale: {x: 1, y: 1, z: 0.9999999}
+    - name: Boyu:Solving:Neck
+      parentName: Boyu:Solving:Spine3
+      position: {x: -0.000000047683713, y: 0.0126442425, z: 0.12643602}
+      rotation: {x: -0.04741022, y: 0.023138236, z: 0.029172182, w: 0.99818134}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: Boyu:Solving:Neck1
+      parentName: Boyu:Solving:Neck
+      position: {x: 0.00000015258789, y: 0.000000095367426, z: 0.048796576}
+      rotation: {x: -0.04340244, y: -0.03119192, z: 0.031541437, w: 0.9980724}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: Boyu:Solving:Head
+      parentName: Boyu:Solving:Neck1
+      position: {x: -0, y: 0.000000019073486, z: 0.048796643}
+      rotation: {x: 0.092254765, y: -0.109338164, z: 0.02064722, w: 0.98949885}
+      scale: {x: 1, y: 0.9999998, z: 1}
+    - name: Boyu:Solving:HeadEnd
+      parentName: Boyu:Solving:Head
+      position: {x: -0.000000095367426, y: 0.0000003147125, z: 0.08439949}
+      rotation: {x: 4.6566126e-10, y: 0.0000000019208524, z: 0.0000000050058584, w: 1}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1}
+    - name: Boyu:Solving:HeadEnd_end
+      parentName: Boyu:Solving:HeadEnd
+      position: {x: -0, y: 0.08439957, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:RightShoulder
+      parentName: Boyu:Solving:Spine3
+      position: {x: -0.000000047683713, y: 0.0000005245209, z: 0.08850514}
+      rotation: {x: -0.05046219, y: -0.7908804, z: -0.03883491, w: 0.608649}
+      scale: {x: 1, y: 1, z: 0.9999999}
+    - name: Boyu:Solving:RightArm
+      parentName: Boyu:Solving:RightShoulder
+      position: {x: -0.000000095367426, y: 0.00000012397766, z: 0.16029271}
+      rotation: {x: 0.096376136, y: 0.08986198, z: 0.060186177, w: 0.98945147}
+      scale: {x: 1, y: 0.9999998, z: 1.0000001}
+    - name: Boyu:Solving:RightForeArm
+      parentName: Boyu:Solving:RightArm
+      position: {x: -0, y: 0.00000037670134, z: 0.26492432}
+      rotation: {x: -0.03720633, y: 0.0043765074, z: -0.068969235, w: 0.99691516}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Boyu:Solving:RightHand
+      parentName: Boyu:Solving:RightForeArm
+      position: {x: 0.000000019073486, y: -0.00000017285346, z: 0.194775}
+      rotation: {x: -0.0038640671, y: 0.07858674, z: -0.0019731468, w: 0.9968978}
+      scale: {x: 1, y: 0.99999994, z: 0.9999999}
+    - name: Boyu:Solving:RightHandMiddle1
+      parentName: Boyu:Solving:RightHand
+      position: {x: -0.000000057220458, y: 0.000000035762785, z: 0.080942154}
+      rotation: {x: 0.03649942, y: -0.07309815, z: 0.0048440224, w: 0.9966449}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1}
+    - name: Boyu:Solving:RightHandMiddle2
+      parentName: Boyu:Solving:RightHandMiddle1
+      position: {x: -0.000000038146972, y: -0.0000005894899, z: 0.042984884}
+      rotation: {x: 0.0000070519714, y: -0.03675137, z: 0.00000050012, w: 0.99932444}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: Boyu:Solving:RightHandMiddle3
+      parentName: Boyu:Solving:RightHandMiddle2
+      position: {x: -0.000000095367426, y: 0.00000023424624, z: 0.027927216}
+      rotation: {x: 0.0000013844257, y: -0.03857807, z: -0.000000998697, w: 0.99925566}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:RightHandMiddle4
+      parentName: Boyu:Solving:RightHandMiddle3
+      position: {x: -0.000000009536743, y: 0.0000004684925, z: 0.016516456}
+      rotation: {x: 1.1641534e-10, y: -0.000000003594323, z: -0.0000000022555469, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:RightHandMiddle4_end
+      parentName: Boyu:Solving:RightHandMiddle4
+      position: {x: -0, y: 0.016516399, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:RightHandRing
+      parentName: Boyu:Solving:RightHand
+      position: {x: -0.0023246573, y: -0.008600619, z: 0.0023246955}
+      rotation: {x: 0.07266688, y: -0.010755618, z: -0.07483719, w: 0.99448645}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:RightHandRing1
+      parentName: Boyu:Solving:RightHandRing
+      position: {x: 0.000000038146972, y: 0.00000016212464, z: 0.071535416}
+      rotation: {x: 0.0033513824, y: -0.11106265, z: 0.00037449162, w: 0.99380773}
+      scale: {x: 1, y: 0.9999999, z: 1}
+    - name: Boyu:Solving:RightHandRing2
+      parentName: Boyu:Solving:RightHandRing1
+      position: {x: 0.000000038146972, y: -0.00000024318695, z: 0.040035382}
+      rotation: {x: -0.06399318, y: 0.046419926, z: -0.014876401, w: 0.9967591}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:RightHandRing3
+      parentName: Boyu:Solving:RightHandRing2
+      position: {x: 0.0000000333786, y: 0.00000047683716, z: 0.027717313}
+      rotation: {x: -0.0000057741963, y: -0.038494814, z: -0.0000001427251, w: 0.9992588}
+      scale: {x: 1, y: 1, z: 0.9999999}
+    - name: Boyu:Solving:RightHandRing4
+      parentName: Boyu:Solving:RightHandRing3
+      position: {x: -0.00000005483627, y: -0.00000014305114, z: 0.016421594}
+      rotation: {x: 0.7040233, y: -0.00000012852244, z: 0.0000024244705, w: 0.7101769}
+      scale: {x: 1, y: 1, z: 0.9999999}
+    - name: Boyu:Solving:RightHandRing4_end
+      parentName: Boyu:Solving:RightHandRing4
+      position: {x: -0, y: 0.016421473, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:RightHandPinky
+      parentName: Boyu:Solving:RightHandRing
+      position: {x: -0.0023245239, y: -0.0086008925, z: 0.002324562}
+      rotation: {x: 0.093151495, y: -0.0165576, z: -0.046519127, w: 0.9944268}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: Boyu:Solving:RightHandPinky1
+      parentName: Boyu:Solving:RightHandPinky
+      position: {x: -0.000000114440915, y: 0.00000046133994, z: 0.060545977}
+      rotation: {x: -0.087966114, y: -0.0010358911, z: -0.0010670563, w: 0.9961224}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: Boyu:Solving:RightHandPinky2
+      parentName: Boyu:Solving:RightHandPinky1
+      position: {x: -0.000000038146972, y: -0.00000023841858, z: 0.032853585}
+      rotation: {x: -0.00000023096797, y: -0.030841973, z: 0.0000015636904, w: 0.9995243}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: Boyu:Solving:RightHandPinky3
+      parentName: Boyu:Solving:RightHandPinky2
+      position: {x: -0.000000076293944, y: -0.0000001001358, z: 0.02093482}
+      rotation: {x: -0.000005941767, y: -0.036324736, z: 0.0000013364946, w: 0.99934006}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: Boyu:Solving:RightHandPinky4
+      parentName: Boyu:Solving:RightHandPinky3
+      position: {x: 0.00000027179718, y: -0.0000002479553, z: 0.015149555}
+      rotation: {x: 0.000000040978193, y: 9.313227e-10, z: 0.000000019557774, w: 1}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: Boyu:Solving:RightHandPinky4_end
+      parentName: Boyu:Solving:RightHandPinky4
+      position: {x: -0, y: 0.015149519, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:RightHandIndex
+      parentName: Boyu:Solving:RightHand
+      position: {x: -0.0023246193, y: 0.008601014, z: 0.0023247527}
+      rotation: {x: -0.10313555, y: -0.010804777, z: -0.05841398, w: 0.9928918}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: Boyu:Solving:RightHandIndex1
+      parentName: Boyu:Solving:RightHandIndex
+      position: {x: -0, y: 0.00000028610228, z: 0.07806343}
+      rotation: {x: -0.22452633, y: -0.020003429, z: -0.010396338, w: 0.9742072}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Boyu:Solving:RightHandIndex2
+      parentName: Boyu:Solving:RightHandIndex1
+      position: {x: -0.000000019073486, y: 0.0000001001358, z: 0.0418754}
+      rotation: {x: -0.0000101923915, y: -0.034120172, z: 0.0000003911554, w: 0.9994177}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: Boyu:Solving:RightHandIndex3
+      parentName: Boyu:Solving:RightHandIndex2
+      position: {x: 0.000000085830685, y: -0.00000022888183, z: 0.024980478}
+      rotation: {x: 0.0000006059552, y: -0.040788505, z: 0.00000012278261, w: 0.99916786}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: Boyu:Solving:RightHandIndex4
+      parentName: Boyu:Solving:RightHandIndex3
+      position: {x: -0.0000000047683715, y: 0.000000028610229, z: 0.015016527}
+      rotation: {x: -0.0000000013969839, y: -3.4924597e-10, z: -1.1641532e-10, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:RightHandIndex4_end
+      parentName: Boyu:Solving:RightHandIndex4
+      position: {x: -0, y: 0.015016633, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:RightHandThumb1
+      parentName: Boyu:Solving:RightHandIndex
+      position: {x: -0.0069738384, y: 0.00860127, z: 0.0023246384}
+      rotation: {x: -0.2273272, y: -0.101545714, z: 0.5250932, w: 0.81381077}
+      scale: {x: 0.99999994, y: 0.9999999, z: 1}
+    - name: Boyu:Solving:RightHandThumb2
+      parentName: Boyu:Solving:RightHandThumb1
+      position: {x: 0.0000001335144, y: -0.000000057220458, z: 0.05100309}
+      rotation: {x: 0.2447097, y: -0.078052, z: -0.01886428, w: 0.96626556}
+      scale: {x: 0.9999999, y: 1, z: 0.99999994}
+    - name: Boyu:Solving:RightHandThumb3
+      parentName: Boyu:Solving:RightHandThumb2
+      position: {x: -0.000000114440915, y: -0.000000057220458, z: 0.03495758}
+      rotation: {x: -0.00000026822084, y: -0.040898893, z: 0.00000032782546, w: 0.9991633}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: Boyu:Solving:RightHandThumb4
+      parentName: Boyu:Solving:RightHandThumb3
+      position: {x: 0.000000057220458, y: 0.000000038146972, z: 0.020569686}
+      rotation: {x: 0.7040099, y: 0.0000048261113, z: -0.0000049286887, w: 0.7101901}
+      scale: {x: 1, y: 0.9999999, z: 0.99999994}
+    - name: Boyu:Solving:RightHandThumb4_end
+      parentName: Boyu:Solving:RightHandThumb4
+      position: {x: -0, y: 0.020569554, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:LeftShoulder
+      parentName: Boyu:Solving:Spine3
+      position: {x: -0.000000047683713, y: 0.0000005245209, z: 0.08850514}
+      rotation: {x: -0.04702715, y: 0.72683346, z: 0.044241015, w: 0.68377215}
+      scale: {x: 1, y: 0.9999999, z: 1}
+    - name: Boyu:Solving:LeftArm
+      parentName: Boyu:Solving:LeftShoulder
+      position: {x: 0.000000019073486, y: -0.0000001168251, z: 0.16029266}
+      rotation: {x: 0.038363274, y: -0.032542042, z: -0.026942434, w: 0.9983704}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:LeftForeArm
+      parentName: Boyu:Solving:LeftArm
+      position: {x: -0, y: 0.000000076293944, z: 0.26492432}
+      rotation: {x: -0.03774292, y: -0.0089603355, z: -0.068273425, w: 0.9969122}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Boyu:Solving:LeftHand
+      parentName: Boyu:Solving:LeftForeArm
+      position: {x: 0.000000057220458, y: 0.000000069141386, z: 0.19477504}
+      rotation: {x: 0.043982852, y: -0.07195339, z: 0.005398716, w: 0.9964231}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Boyu:Solving:LeftHandMiddle1
+      parentName: Boyu:Solving:LeftHand
+      position: {x: 0.000000076293944, y: -0.00000021219253, z: 0.08280495}
+      rotation: {x: 0.024478013, y: 0.076939024, z: -0.0048622205, w: 0.9967235}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:LeftHandMiddle2
+      parentName: Boyu:Solving:LeftHandMiddle1
+      position: {x: 0.000000038146972, y: -0.0000000667572, z: 0.04419754}
+      rotation: {x: 0.000001754611, y: 0.036198784, z: 0.00000017764972, w: 0.99934465}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: Boyu:Solving:LeftHandMiddle3
+      parentName: Boyu:Solving:LeftHandMiddle2
+      position: {x: 0.00000014543534, y: 0.0000000667572, z: 0.029313955}
+      rotation: {x: -0.0000003522553, y: 0.0382849, z: 0.00000017154046, w: 0.9992669}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:LeftHandMiddle4
+      parentName: Boyu:Solving:LeftHandMiddle3
+      position: {x: 0.000000019073486, y: -0.000000047683713, z: 0.016708564}
+      rotation: {x: 0.0000000037252903, y: 0.0000000037252903, z: -0.0000000027939677, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:LeftHandMiddle4_end
+      parentName: Boyu:Solving:LeftHandMiddle4
+      position: {x: -0, y: 0.016708616, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:LeftHandRing
+      parentName: Boyu:Solving:LeftHand
+      position: {x: 0.0023246384, y: -0.010063946, z: 0.0023246002}
+      rotation: {x: 0.072925374, y: 0.014690592, z: 0.088147186, w: 0.9933258}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: Boyu:Solving:LeftHandRing1
+      parentName: Boyu:Solving:LeftHandRing
+      position: {x: -0.00000030517577, y: -0.000000095367426, z: 0.07317386}
+      rotation: {x: 0.005643677, y: 0.11481002, z: -0.0006522349, w: 0.99337125}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: Boyu:Solving:LeftHandRing2
+      parentName: Boyu:Solving:LeftHandRing1
+      position: {x: -0.0000001335144, y: -0.0000002813339, z: 0.04082883}
+      rotation: {x: -0.06729062, y: -0.053527024, z: 0.015965769, w: 0.9961686}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: Boyu:Solving:LeftHandRing3
+      parentName: Boyu:Solving:LeftHandRing2
+      position: {x: 0.00000012397766, y: -0.00000006198883, z: 0.028568095}
+      rotation: {x: -0.000008761877, y: 0.038964815, z: -0.0000007150225, w: 0.99924064}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.9999999}
+    - name: Boyu:Solving:LeftHandRing4
+      parentName: Boyu:Solving:LeftHandRing3
+      position: {x: 0.000000026226044, y: -0.00000042438506, z: 0.016612662}
+      rotation: {x: 0.7040262, y: 0.0000016000114, z: -0.0000013493244, w: 0.7101739}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:LeftHandRing4_end
+      parentName: Boyu:Solving:LeftHandRing4
+      position: {x: -0, y: 0.016612591, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:LeftHandPinky
+      parentName: Boyu:Solving:LeftHandRing
+      position: {x: 0.0023243523, y: -0.010064101, z: 0.0023246289}
+      rotation: {x: 0.09124942, y: 0.016090445, z: 0.039995786, w: 0.9948945}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:LeftHandPinky1
+      parentName: Boyu:Solving:LeftHandPinky
+      position: {x: -0.00000017166137, y: -0.000000076293944, z: 0.060776364}
+      rotation: {x: -0.08629679, y: -0.012503477, z: -0.0008749395, w: 0.99619067}
+      scale: {x: 0.99999994, y: 0.9999999, z: 1}
+    - name: Boyu:Solving:LeftHandPinky2
+      parentName: Boyu:Solving:LeftHandPinky1
+      position: {x: -0.00000015974044, y: -0.0000001335144, z: 0.03401966}
+      rotation: {x: 0.0000064149476, y: 0.031273346, z: 0.0000013896492, w: 0.9995109}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1.0000001}
+    - name: Boyu:Solving:LeftHandPinky3
+      parentName: Boyu:Solving:LeftHandPinky2
+      position: {x: 0.00000011920929, y: 0.0000005531311, z: 0.02181787}
+      rotation: {x: -0.000006616079, y: 0.03670046, z: 0.0000011879457, w: 0.99932635}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1}
+    - name: Boyu:Solving:LeftHandPinky4
+      parentName: Boyu:Solving:LeftHandPinky3
+      position: {x: -0.00000027656554, y: 0.000000104904174, z: 0.015325851}
+      rotation: {x: -0.000000045169152, y: -0.0000000055879354, z: -4.656611e-10, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: Boyu:Solving:LeftHandPinky4_end
+      parentName: Boyu:Solving:LeftHandPinky4
+      position: {x: -0, y: 0.015325842, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:LeftHandIndex
+      parentName: Boyu:Solving:LeftHand
+      position: {x: 0.0023244857, y: 0.0100634005, z: 0.0023246384}
+      rotation: {x: -0.10698354, y: 0.010940678, z: 0.06840162, w: 0.9918448}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Boyu:Solving:LeftHandIndex1
+      parentName: Boyu:Solving:LeftHandIndex
+      position: {x: -0.00000019073485, y: 0.00000017166137, z: 0.080005184}
+      rotation: {x: -0.22430655, y: -0.030978981, z: 0.0027930415, w: 0.97402215}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: Boyu:Solving:LeftHandIndex2
+      parentName: Boyu:Solving:LeftHandIndex1
+      position: {x: -0.00000015258789, y: 0.00000035762787, z: 0.04339363}
+      rotation: {x: 0.000001922249, y: 0.033064682, z: 0.0000014682586, w: 0.99945325}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: Boyu:Solving:LeftHandIndex3
+      parentName: Boyu:Solving:LeftHandIndex2
+      position: {x: 0.000000028610229, y: 0.0000003862381, z: 0.02583417}
+      rotation: {x: -0.0000115716675, y: 0.040249467, z: -0.0000003570381, w: 0.9991897}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Boyu:Solving:LeftHandIndex4
+      parentName: Boyu:Solving:LeftHandIndex3
+      position: {x: 0.000000009536743, y: -0.0000004863739, z: 0.015191459}
+      rotation: {x: 4.171597e-26, y: 0.000000004190951, z: -0.0000000023283067, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:LeftHandIndex4_end
+      parentName: Boyu:Solving:LeftHandIndex4
+      position: {x: -0, y: 0.015191395, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:LeftHandThumb1
+      parentName: Boyu:Solving:LeftHandIndex
+      position: {x: 0.00697361, y: 0.010063648, z: 0.0023246764}
+      rotation: {x: -0.22642606, y: 0.10041983, z: -0.50818264, w: 0.8248621}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: Boyu:Solving:LeftHandThumb2
+      parentName: Boyu:Solving:LeftHandThumb1
+      position: {x: 0.00000019073485, y: 0.000000038146972, z: 0.05182767}
+      rotation: {x: 0.2586019, y: 0.06019044, z: 0.03436306, w: 0.96349436}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:LeftHandThumb3
+      parentName: Boyu:Solving:LeftHandThumb2
+      position: {x: 0.000000019073486, y: -0.0000001335144, z: 0.035975646}
+      rotation: {x: -0.00000093030786, y: 0.04267876, z: 0.0000002311787, w: 0.9990889}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: Boyu:Solving:LeftHandThumb4
+      parentName: Boyu:Solving:LeftHandThumb3
+      position: {x: 0.00000043869017, y: -0.000000114440915, z: 0.020809287}
+      rotation: {x: 0.7040175, y: -0.00000090338256, z: -0.000018372984, w: 0.71018267}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: Boyu:Solving:LeftHandThumb4_end
+      parentName: Boyu:Solving:LeftHandThumb4
+      position: {x: -0, y: 0.02080896, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:RightUpLeg
+      parentName: Boyu:Solving:Hips
+      position: {x: -0.098294236, y: 0.00000014781952, z: -0.000000009536743}
+      rotation: {x: -0.08845705, y: -0.003758335, z: -0.04122756, w: 0.99521935}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1}
+    - name: Boyu:Solving:RightLeg
+      parentName: Boyu:Solving:RightUpLeg
+      position: {x: -0.00000013589859, y: -0.00000028610228, z: -0.37256712}
+      rotation: {x: 0.008107852, y: 0.0000000010477724, z: 2.3283825e-10, w: 0.99996716}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Boyu:Solving:RightFoot
+      parentName: Boyu:Solving:RightLeg
+      position: {x: 0.0000000706315, y: -0.00000015616416, z: -0.39719504}
+      rotation: {x: -0.025118798, y: -0.043636452, z: 0.055600442, w: 0.9971828}
+      scale: {x: 0.99999994, y: 0.9999999, z: 1}
+    - name: Boyu:Solving:RightToeBase
+      parentName: Boyu:Solving:RightFoot
+      position: {x: -0.00000016205013, y: 0.11871048, z: 0.00000014781952}
+      rotation: {x: -0.027280942, y: -6.98752e-10, z: -0.0000000015721919, w: 0.9996278}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:RightToeBaseEnd
+      parentName: Boyu:Solving:RightToeBase
+      position: {x: 0.00000008802861, y: 0.07288914, z: 0.000000102519984}
+      rotation: {x: -0.000000007450581, y: 2.3283064e-10, z: -0.0000000072177504, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Boyu:Solving:RightToeBaseEnd_end
+      parentName: Boyu:Solving:RightToeBaseEnd
+      position: {x: -0, y: 0.07288917, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:LeftUpLeg
+      parentName: Boyu:Solving:Hips
+      position: {x: 0.098294236, y: 0.00000041484833, z: -0.000000038146972}
+      rotation: {x: -0.10041746, y: -0.07601437, z: -0.027729442, w: 0.99164975}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:LeftLeg
+      parentName: Boyu:Solving:LeftUpLeg
+      position: {x: 0.0000000500679, y: -0.0000002479553, z: -0.37256724}
+      rotation: {x: 0.040510282, y: 0.0000000031457965, z: -0.000000001514643, w: 0.9991791}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.9999999}
+    - name: Boyu:Solving:LeftFoot
+      parentName: Boyu:Solving:LeftLeg
+      position: {x: -0.00000010877847, y: -0.00000018984079, z: -0.39719513}
+      rotation: {x: -0.01098407, y: 0.07095173, z: -0.0065001505, w: 0.9973981}
+      scale: {x: 0.99999994, y: 0.9999999, z: 1}
+    - name: Boyu:Solving:LeftToeBase
+      parentName: Boyu:Solving:LeftFoot
+      position: {x: -0.000000088214875, y: 0.11871097, z: 0.000000038146972}
+      rotation: {x: 0.064580776, y: 9.332711e-10, z: 1.1665886e-10, w: 0.9979125}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:LeftToeBaseEnd
+      parentName: Boyu:Solving:LeftToeBase
+      position: {x: 0.000000011324882, y: 0.06578101, z: -0.000000014305114}
+      rotation: {x: 0.0000000011641533, y: 6.9849193e-10, z: 0.0000000018044375, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Boyu:Solving:LeftToeBaseEnd_end
+      parentName: Boyu:Solving:LeftToeBaseEnd
+      position: {x: -0, y: 0.065780714, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 3
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
